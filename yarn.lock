@@ -3340,7 +3340,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@internationalized/date@npm:^3.12.1, @internationalized/date@npm:^3.12.4, @internationalized/date@npm:^3.5.3":
+"@internationalized/date@npm:^3.12.1, @internationalized/date@npm:^3.12.4":
   version: 3.12.4
   resolution: "@internationalized/date@npm:3.12.4"
   dependencies:
@@ -3368,31 +3368,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@internationalized/message@npm:^3.1.9":
-  version: 3.1.10
-  resolution: "@internationalized/message@npm:3.1.10"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    intl-messageformat: ^10.1.0
-  checksum: 54a0bc2ff3fd542e263ac1757ab97d3a4839d59b669f679ca09b5e4ff2c4bdb1c5469fdb309114c2417dff0bf5a80e32fb6552aa9679726e21d9f55433722423
-  languageName: node
-  linkType: hard
-
 "@internationalized/number@npm:^3.5.3":
   version: 3.5.3
   resolution: "@internationalized/number@npm:3.5.3"
   dependencies:
     "@swc/helpers": ^0.5.0
   checksum: f905cb5302d5a84660fbe0264930fadf286c7a5860373c289863bc2b9d003690552743da2b3155d65e3e9fd0e49b83673caf49c306b9bab39d6e871b6777c588
-  languageName: node
-  linkType: hard
-
-"@internationalized/number@npm:^3.6.10":
-  version: 3.6.10
-  resolution: "@internationalized/number@npm:3.6.10"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-  checksum: e6f1da5380502c163a3db66c2052f5ee4abeb7164513e18d38d316d8b74e30a3e07adda686b74f59e3d8d977c3b92b69cb13417536498ce9a5249fe2d3fb3eaf
   languageName: node
   linkType: hard
 
@@ -3405,7 +3386,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@internationalized/string@npm:^3.2.10, @internationalized/string@npm:^3.2.2, @internationalized/string@npm:^3.2.8":
+"@internationalized/string@npm:^3.2.10":
   version: 3.2.10
   resolution: "@internationalized/string@npm:3.2.10"
   dependencies:
@@ -3769,17 +3750,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@plone-collective/volto-contents-next@npm:0.5.5":
+"@plone-collective/volto-contents-next@github:collective/volto-contents-next":
   version: 0.5.5
-  resolution: "@plone-collective/volto-contents-next@npm:0.5.5"
+  resolution: "@plone-collective/volto-contents-next@https://github.com/collective/volto-contents-next.git#commit=fa467cd1663cebeced49f4df505dadeeee777f43"
   dependencies:
-    "@plone/components": 2.0.0-alpha.7
-    react-aria: 3.33.0
-    react-aria-components: 1.2.0
+    "@plone/components": ^4.2.1
+    react-aria: ^3.33.0
+    react-aria-components: ^1.17.0
     usehooks-ts: 3.1.0
   peerDependencies:
     "@plone/volto": ">=17.0.0"
-  checksum: f8265183138495ce501b2ef69a81b0d7b3067e262765681801ae8f16ead169c04c7fc3ea1851359429898ffc5c56189a5bd4dc562e2676191413c840fa9029da
+  checksum: 0d707ac7e47aef043843d39702b97e7626a57210fad2dce237f17eb0936bcc2f62728908253a009fe8eabf5f776b17f41c7eca6a402546926a51a89813579a0b
   languageName: node
   linkType: hard
 
@@ -3829,6 +3810,31 @@ __metadata:
     react-dom:
       optional: true
   checksum: 6eb35f5ef61940e3099e1496582967e5ea07931c268cc869c4c8a41e13095dcc1d16f7578c53c6bfb8e48fe046cc099eddff88fa4079cc73bc34f816aec494c2
+  languageName: node
+  linkType: hard
+
+"@plone/components@npm:^4.2.1":
+  version: 4.2.2
+  resolution: "@plone/components@npm:4.2.2"
+  dependencies:
+    "@internationalized/date": ^3.12.1
+    "@react-aria/utils": ^3.34.0
+    "@react-spectrum/utils": ^3.13.0
+    clsx: ^2.1.1
+    react-aria: ^3.48.0
+    react-aria-components: ^1.17.0
+    react-stately: ^3.46.0
+    tailwind-merge: ^3.5.0
+    tailwind-variants: ^3.2.2
+    tailwindcss: ^4.1.12
+    tailwindcss-animate: ^1.0.7
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+  checksum: fef55647b156f31111744d64817ed07bb3b3c7489281cc2f86a8fe24125a52c5928ca388d9f68cd6967344b3531b5fe38130894db20fb147682d00c6181ee06d
   languageName: node
   linkType: hard
 
@@ -3891,19 +3897,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/breadcrumbs@npm:^3.5.12":
-  version: 3.6.1
-  resolution: "@react-aria/breadcrumbs@npm:3.6.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 0f1575a66657f36df2b104745a766d9d9c1cd0b9fb02c25f411bddd658dc2a01d974ae23d4697b35c60a373ca53321119f9b0304b4e1eafdf312912775484a05
-  languageName: node
-  linkType: hard
-
 "@react-aria/breadcrumbs@npm:^3.5.16":
   version: 3.5.16
   resolution: "@react-aria/breadcrumbs@npm:3.5.16"
@@ -3917,19 +3910,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: f0e8aa9401930a343c8814d809fe4fa9b7395c96024f9e5312c573a65492ddeb03558133c7957d88fc1914494412f1902eb640743686bc0a4fdb3e2505adb502
-  languageName: node
-  linkType: hard
-
-"@react-aria/button@npm:^3.15.0, @react-aria/button@npm:^3.9.4":
-  version: 3.15.1
-  resolution: "@react-aria/button@npm:3.15.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 4165fd1bde052906a8868ae0db6467e7fe51416c57202cce7f685d965469635cfc90c8d483c13cae01c6602cdac19978a61d6d3c26199b6c9228e8871a2f4adb
   languageName: node
   linkType: hard
 
@@ -3971,33 +3951,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/calendar@npm:^3.5.7":
-  version: 3.10.1
-  resolution: "@react-aria/calendar@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 4c94275ba7bbf8ddb8276b4003834de8a5fb60f9fe067c31a6be85428c3ebf6c5915e07618e6533ac0f6f651588b5426fe95bd21550a3d912ee1ccbe86ad958d
-  languageName: node
-  linkType: hard
-
-"@react-aria/checkbox@npm:^3.14.2":
-  version: 3.17.1
-  resolution: "@react-aria/checkbox@npm:3.17.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 3452641c11a3412edb1ecabf560a9bdc5375e5afd01c394d77e621925bd50559949a37ab15c95c58772e343874a09ed25ea11cc9c6a8ab3d21f61357c6fdac0d
-  languageName: node
-  linkType: hard
-
 "@react-aria/checkbox@npm:^3.14.6":
   version: 3.14.6
   resolution: "@react-aria/checkbox@npm:3.14.6"
@@ -4032,30 +3985,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: dad3655789d80efd1f6a89700d0c2cbcb8930125bcf47077b764b002080b3c93abeed7b7b130e17126af3049a193dd35f50f9b11e1621a51afa12288ad822315
-  languageName: node
-  linkType: hard
-
-"@react-aria/color@npm:3.0.0-beta.32":
-  version: 3.0.0-beta.32
-  resolution: "@react-aria/color@npm:3.0.0-beta.32"
-  dependencies:
-    "@react-aria/i18n": ^3.11.0
-    "@react-aria/interactions": ^3.21.2
-    "@react-aria/numberfield": ^3.11.2
-    "@react-aria/slider": ^3.7.7
-    "@react-aria/spinbutton": ^3.6.4
-    "@react-aria/textfield": ^3.14.4
-    "@react-aria/utils": ^3.24.0
-    "@react-aria/visually-hidden": ^3.8.11
-    "@react-stately/color": ^3.6.0
-    "@react-stately/form": ^3.0.2
-    "@react-types/color": 3.0.0-beta.24
-    "@react-types/shared": ^3.23.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: fcaa145f2dcf2e56c3ecac44f80bf767ea5251edcacd059889ce96e8e1e7f9d168a723864b763d66554fddc344c946d63749cdf2421317564da00c0fe199ace0
   languageName: node
   linkType: hard
 
@@ -4109,33 +4038,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/combobox@npm:^3.9.0":
-  version: 3.16.1
-  resolution: "@react-aria/combobox@npm:3.16.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 5d4ed3ac7bd4e78c5b78b3d77d0b19bbd1484200abce0b8499a7756a199c17d3065270d8c02c30f471bc03cf107d98b66841d958488ca0bffe41df10ec4d3fbb
-  languageName: node
-  linkType: hard
-
-"@react-aria/datepicker@npm:^3.10.0":
-  version: 3.17.1
-  resolution: "@react-aria/datepicker@npm:3.17.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: fb3b930e7fb7a2baa4dc3324fa0dd1ed158a86c96f0c7e9d510f9724c9a7451506ebc987172f917f4c98ba9690cbb462f59c48f54b784314c495ace746cdd0a1
-  languageName: node
-  linkType: hard
-
 "@react-aria/datepicker@npm:^3.11.2":
   version: 3.11.2
   resolution: "@react-aria/datepicker@npm:3.11.2"
@@ -4165,19 +4067,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/dialog@npm:^3.5.13":
-  version: 3.6.1
-  resolution: "@react-aria/dialog@npm:3.6.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: e202f96b9385711e7f9f06ee6bcfb6cb0f5564fe3cb7a2f23ae9fa343a731ed1abd51f61ae87fe267ee17ca7e3f308fdfe94c30dd4540601bebe379c6d05196a
-  languageName: node
-  linkType: hard
-
 "@react-aria/dialog@npm:^3.5.17":
   version: 3.5.17
   resolution: "@react-aria/dialog@npm:3.5.17"
@@ -4192,20 +4081,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 2a43a973ea3d0237cca34b03208454564be34da5b0ff5d7527d392378db6d870986f285c901378534b6e0b51bd140d492e38a6f9cd3f12a6e357ddf1ba9141b9
-  languageName: node
-  linkType: hard
-
-"@react-aria/dnd@npm:^3.6.0":
-  version: 3.12.1
-  resolution: "@react-aria/dnd@npm:3.12.1"
-  dependencies:
-    "@react-types/shared": ^3.34.0
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: be2caeb605d9f721530c9fa34179b9009dec09f394308e7a67d857c4dd1acf9025dd0f33d22f26ddfad7d82d39de2c5e85024cc00061c55b6c6f446a21b0c7d9
   languageName: node
   linkType: hard
 
@@ -4227,19 +4102,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 265a2f6b708d5bd76ad0b1e1d29a04b90c2002f93eef0a021c220678013d6144daf6471f783e0d773bf6b955247b5df9ad63163351869ce8927942cdfd7b76a5
-  languageName: node
-  linkType: hard
-
-"@react-aria/focus@npm:^3.17.0":
-  version: 3.22.1
-  resolution: "@react-aria/focus@npm:3.22.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 7f24b0e03f7f835ac8a3b6b4ff5125d05f23b8c796653be555e11a83b00cf07d83a84782a1fa95d412eafbdda7adcb4ff2b44f68a28eabb3f6e42485a6fcfc58
   languageName: node
   linkType: hard
 
@@ -4297,19 +4159,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/gridlist@npm:^3.8.0":
-  version: 3.15.1
-  resolution: "@react-aria/gridlist@npm:3.15.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 06634d51b0c6435dc7c25f5b5d85d5f5fc137a73ea70188683449c7dd30c2dd98611b1b35744739427c0c3fa4fed7ed546da0d9e73d6f806989193422ac70a3c
-  languageName: node
-  linkType: hard
-
 "@react-aria/gridlist@npm:^3.9.3":
   version: 3.9.3
   resolution: "@react-aria/gridlist@npm:3.9.3"
@@ -4332,22 +4181,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/i18n@npm:^3.11.0":
-  version: 3.13.1
-  resolution: "@react-aria/i18n@npm:3.13.1"
-  dependencies:
-    "@internationalized/date": ^3.12.1
-    "@internationalized/message": ^3.1.9
-    "@internationalized/string": ^3.2.8
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: dc5455495003aab6f13e738b1b972a5f70efdd0a1e96e8b91cfa327c4489519b2a285a2c6b62392cc0f7ad26cf3afd1f5301bc0a87c7e01423ff55f699950eeb
-  languageName: node
-  linkType: hard
-
 "@react-aria/i18n@npm:^3.12.2":
   version: 3.12.2
   resolution: "@react-aria/i18n@npm:3.12.2"
@@ -4363,20 +4196,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 53e36b1e93c80b8a227f750d6fd46e8bdfe41added599d3fa70602707d37895ca5a2cfc8cc922cf42d8835220a1ae8ee11234b3da6b17e3c4668c21b476d31b2
-  languageName: node
-  linkType: hard
-
-"@react-aria/interactions@npm:^3.21.2":
-  version: 3.28.1
-  resolution: "@react-aria/interactions@npm:3.28.1"
-  dependencies:
-    "@react-types/shared": ^3.34.0
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: aa397bce2bb9bebad0c99f667e54bab66ca4ef5328158568b45cc1eadce11504bcbf1015c4a88f1e9ff86463c1fc8950c7a8bf2d8d14f68ae4c049b30e5925d6
   languageName: node
   linkType: hard
 
@@ -4407,32 +4226,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/label@npm:^3.7.7":
-  version: 3.8.1
-  resolution: "@react-aria/label@npm:3.8.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: c1a35814dce87ad69ffc945551ab91f80d1ada854e40a73e05f0383a9e83c679ec56c1e2c330704b77f0e624feb9e59ac48c65cddc39c032ba461694df7911ed
-  languageName: node
-  linkType: hard
-
-"@react-aria/link@npm:^3.7.0":
-  version: 3.9.1
-  resolution: "@react-aria/link@npm:3.9.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: d0b0df1b2f796faa015d18014cfd325e11912c78843712fcccd43bd2ec7cdb6562481efca49034944cdf23a0985f9552fa72d75fa4d0e163164bc26c93304137
-  languageName: node
-  linkType: hard
-
 "@react-aria/link@npm:^3.7.4":
   version: 3.7.4
   resolution: "@react-aria/link@npm:3.7.4"
@@ -4446,19 +4239,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: ade14a7640d7e54571244b8d6bd4f7e177d7fe647e2819436a09aeaa0428a841f75c16c09f93c25aa18d1b8c99fba9f48accecbdc94f39183cff05771c91eaad
-  languageName: node
-  linkType: hard
-
-"@react-aria/listbox@npm:^3.12.0":
-  version: 3.16.1
-  resolution: "@react-aria/listbox@npm:3.16.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 9b26f071fd5b3355d20628da6fb4837bf93d75e5045f10526e54916f6885867c9d984d1c2363dc1b3d8ca268c9a18403a2030c36e67d7ecc1daa5e2067e29599
   languageName: node
   linkType: hard
 
@@ -4491,19 +4271,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/menu@npm:^3.14.0":
-  version: 3.22.1
-  resolution: "@react-aria/menu@npm:3.22.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: e4e2ceac51c918a30dedca25fab87163a088e6ae77b7d06301b8b1dd74a6df73d9171e63d933c9f25eabc5cf76f567cbb097ab72ac6e4bc52a13b073abd73fda
-  languageName: node
-  linkType: hard
-
 "@react-aria/menu@npm:^3.15.3":
   version: 3.15.3
   resolution: "@react-aria/menu@npm:3.15.3"
@@ -4528,19 +4295,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/meter@npm:^3.4.12":
-  version: 3.5.1
-  resolution: "@react-aria/meter@npm:3.5.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 83f50c7226b79722ce17ad4d0eb7d72df2708e0a992fb482c581c8edd02c17210f8a8a062fdb4dcefe1361e444d2b4d1a4857e2daebca487cda432bb3d2f5682
-  languageName: node
-  linkType: hard
-
 "@react-aria/meter@npm:^3.4.16":
   version: 3.4.16
   resolution: "@react-aria/meter@npm:3.4.16"
@@ -4552,19 +4306,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 36dcff44b9493ea93eb278f69afb1248a2352efc8cd0b7458e72924205f6c0290b5727dee587ce6675de17bb23b08baf0567043ae0629cb42ba72c197d50d5d6
-  languageName: node
-  linkType: hard
-
-"@react-aria/numberfield@npm:^3.11.2":
-  version: 3.13.1
-  resolution: "@react-aria/numberfield@npm:3.13.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 19d3434f96b469355d375f459c44a1cc4b2aa05a9b104d2e19ac6cc6859321ab9a622219caf43485eed1bbce19cb9d9cd04a896fc67cca03d7b186c79b8ae0e1
   languageName: node
   linkType: hard
 
@@ -4590,19 +4331,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/overlays@npm:^3.22.0":
-  version: 3.32.1
-  resolution: "@react-aria/overlays@npm:3.32.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 6321ded06f5b6e4750b47c345bbc8c96433493fd6d4548d00069a01c587557f208fc1628b3e1430e21d98c07d3d689db5874d6845d9bcf7aed233fd294614dd1
-  languageName: node
-  linkType: hard
-
 "@react-aria/overlays@npm:^3.23.2":
   version: 3.23.2
   resolution: "@react-aria/overlays@npm:3.23.2"
@@ -4625,19 +4353,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/progress@npm:^3.4.12":
-  version: 3.5.1
-  resolution: "@react-aria/progress@npm:3.5.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 28b2cb20fbccf61fb7da480ebcecdc0df147587a422a60e24923e7d7010ea61c4080e333f29b0b15eb27bbe61c345a19cc3d844bae52e71f2b4058fbeddc0d19
-  languageName: node
-  linkType: hard
-
 "@react-aria/progress@npm:^3.4.16":
   version: 3.4.16
   resolution: "@react-aria/progress@npm:3.4.16"
@@ -4651,20 +4366,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 496d68df73dcbba35a0e144dce2bcd46622abb596ea22f686417db8a0baea51b1126189473688a5c1b3c727c21550cfc08526a4e20483c144f69e3f5fc69468b
-  languageName: node
-  linkType: hard
-
-"@react-aria/radio@npm:^3.10.3":
-  version: 3.13.1
-  resolution: "@react-aria/radio@npm:3.13.1"
-  dependencies:
-    "@react-types/shared": ^3.34.0
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 54526a50d92979ae930b7a18a6e65ed218c5eb15a5931b74c865bfe029fd6536153650571bd7f91299e60d722e74acefb59c6d8ba1f3ea44d6c9ecc067e0c445
   languageName: node
   linkType: hard
 
@@ -4688,19 +4389,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/searchfield@npm:^3.7.4":
-  version: 3.9.1
-  resolution: "@react-aria/searchfield@npm:3.9.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 8f1d86c8adc02d248b4632104c43ee360f36ba37007295d9de276c8b9f5fb1f716bf8afe625c2e02c3ea89df85852b702c21e95bd744cb0221fcc74f7e1bdacb
-  languageName: node
-  linkType: hard
-
 "@react-aria/searchfield@npm:^3.7.8":
   version: 3.7.8
   resolution: "@react-aria/searchfield@npm:3.7.8"
@@ -4716,19 +4404,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 7e96bdcb608c717d29aeb6638c3c5f0a7eb2253b2488abbb4148594ea3dcdbfd0915ce38e2f7b998ee25e305c69ebc43aba9bcdbf31046d97ae0c078b179601e
-  languageName: node
-  linkType: hard
-
-"@react-aria/select@npm:^3.14.4":
-  version: 3.18.1
-  resolution: "@react-aria/select@npm:3.18.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: d1e560b3e07f142fc48e7e5d59750951a9a8316727544b4104af86d151b689950b7703ebfe4c1dc18c9fbd9f985c626af3b574ef7e74781b1a16b5d6f3071b4b
   languageName: node
   linkType: hard
 
@@ -4757,19 +4432,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/selection@npm:^3.18.0":
-  version: 3.28.1
-  resolution: "@react-aria/selection@npm:3.28.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 8e582ed6fde2286f0b08a4856b21a7aa3c303d3fbd09a9b76ed01e02c7d1c9ce040d2b853e239ece35cd8f844abcdac2031c342fdb3c6ec0f031a4d172dd2f7f
-  languageName: node
-  linkType: hard
-
 "@react-aria/selection@npm:^3.19.3":
   version: 3.19.3
   resolution: "@react-aria/selection@npm:3.19.3"
@@ -4785,19 +4447,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: fa37f096476907cbf0583c6d544a31afa87c23b553a82b1563d36ea6bf59b19e5917423b2678ffd8961726525329b389108aff715711692cf1827cccfaff80d2
-  languageName: node
-  linkType: hard
-
-"@react-aria/separator@npm:^3.3.12":
-  version: 3.5.1
-  resolution: "@react-aria/separator@npm:3.5.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 28c02b99f1c968a7dc9fa96d81755ee35d414fa58954f2d1953b8bbd81a280c9bc1af6add7b31f8a7649b54d19fc5de0e9e700520fd88cfe8c27057ec6dfca4a
   languageName: node
   linkType: hard
 
@@ -4833,33 +4482,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/slider@npm:^3.7.7, @react-aria/slider@npm:^3.9.0":
-  version: 3.9.1
-  resolution: "@react-aria/slider@npm:3.9.1"
-  dependencies:
-    "@react-types/shared": ^3.34.0
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 9fd79702073e95532bd270ec16d2112850a09fb7575fe77c0f55de25f989afad5162e1a7a334246e67770243d7748efe07ac7503bbbffdadc322012694a49d4e
-  languageName: node
-  linkType: hard
-
-"@react-aria/spinbutton@npm:^3.6.4":
-  version: 3.8.1
-  resolution: "@react-aria/spinbutton@npm:3.8.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 51bf629e163cece53a5971d6f8ea8c921df6a2ea1390ed501f4f9eb032a7983a9727780b1ee5ad0c4a39e076d3128aeea1899b3a20c1be91915efd5e08fbc1cc
-  languageName: node
-  linkType: hard
-
 "@react-aria/spinbutton@npm:^3.6.8":
   version: 3.6.8
   resolution: "@react-aria/spinbutton@npm:3.6.8"
@@ -4877,19 +4499,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/ssr@npm:^3.9.3":
-  version: 3.10.1
-  resolution: "@react-aria/ssr@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 849cca05649a0288c42dd7ba731d93caae27d029ebc730f0f6dceace2c210d2785b0bb62621b5ede9ecaf6ac8c101dc74caad0d2fb0ffdb3d22f2b2cf3a51d41
-  languageName: node
-  linkType: hard
-
 "@react-aria/ssr@npm:^3.9.5":
   version: 3.9.5
   resolution: "@react-aria/ssr@npm:3.9.5"
@@ -4898,19 +4507,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: cf6b256325c8a3d7983383e2b977f266c57e1f6113782a29054ce0399a227ea1613ffa4e557fec55f9d9508e69218a09d469d2843f2450769f7b3ced7eee0f31
-  languageName: node
-  linkType: hard
-
-"@react-aria/switch@npm:^3.6.3":
-  version: 3.8.1
-  resolution: "@react-aria/switch@npm:3.8.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: a9d2d4f06f63d275f6e4411175c3a1f333cfec9ec39d8c594577f38804c5a0901361023cda818b056c3d0e06b6be0ec1e4fa057635aed3c5cc61b582d87ab19c
   languageName: node
   linkType: hard
 
@@ -4926,19 +4522,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: d2c7ae260406d71df6edb2e7389b1af5c5ec19467894f261ced76d558467c084c1d85c22c2bccb1256faa65ce12f2286c9068d8727f749cf90ecc5701696c18d
-  languageName: node
-  linkType: hard
-
-"@react-aria/table@npm:^3.14.0":
-  version: 3.18.1
-  resolution: "@react-aria/table@npm:3.18.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 9c5c5ffd92e330a711a53a00415ac0f951aab374b7b3e1eee20f4c6273786f942c7a99fd8b96855421e3f86c692bfe10ad2a11a9a3fa03727252d83feceb51f8
   languageName: node
   linkType: hard
 
@@ -4968,20 +4551,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/tabs@npm:^3.9.0":
-  version: 3.12.1
-  resolution: "@react-aria/tabs@npm:3.12.1"
-  dependencies:
-    "@react-types/shared": ^3.34.0
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: c4427507a1c3c61671cf77cbe31c3ec2dbdd98d4e79ac82a58b3a6c6133ccede0e779ac9167d33333ea0fe89acceb32b93e95a77ac656df40e5f75562ad8d546
-  languageName: node
-  linkType: hard
-
 "@react-aria/tabs@npm:^3.9.5":
   version: 3.9.5
   resolution: "@react-aria/tabs@npm:3.9.5"
@@ -4998,19 +4567,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: ff3fe02826ab7808f2796301fe2766a0215c5266705f39fdd7e65b0b51cff3affcdb560cf44f1327ceadac6f4d75e9c59ac34bed721059debe196319dae92ba5
-  languageName: node
-  linkType: hard
-
-"@react-aria/tag@npm:^3.4.0":
-  version: 3.9.1
-  resolution: "@react-aria/tag@npm:3.9.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 3852882447236763f7bc7de4372b25baf32cdb998c37bdd00ac2122018fa05b9931adc225bfc0a78e26b1b32213bfa7d079ed98dece0eded4b645eb017a91ad5
   languageName: node
   linkType: hard
 
@@ -5032,19 +4588,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 5a876cadc90cd5de38cc2facd786bad602439739bc939ed6622bfb7a7b732b8c98008e71e93a2cb1114edb6bc8059876573fdeaad0beeba4f27bb27df0f830a9
-  languageName: node
-  linkType: hard
-
-"@react-aria/textfield@npm:^3.14.4":
-  version: 3.19.1
-  resolution: "@react-aria/textfield@npm:3.19.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 1287a81d600f25ec9d46e4c7b58435b6e00c8d3e820936f421e00e16d5f315d6b1e701985a58420dcc662f5420d8e16295beffe676169079c479e66c406716a9
   languageName: node
   linkType: hard
 
@@ -5084,21 +4627,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/toolbar@npm:3.0.0-beta.4":
-  version: 3.0.0-beta.4
-  resolution: "@react-aria/toolbar@npm:3.0.0-beta.4"
-  dependencies:
-    "@react-aria/focus": ^3.17.0
-    "@react-aria/i18n": ^3.11.0
-    "@react-aria/utils": ^3.24.0
-    "@react-types/shared": ^3.23.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: ae6fc5f49ad7f2b840cfaf91940a6225c181f551243196c407c7cdc76565d0b8e2913184cdc179101a32bb33765e624aa97416f26318b7ecb223e9bbdd0e4aa2
-  languageName: node
-  linkType: hard
-
 "@react-aria/toolbar@npm:3.0.0-beta.8":
   version: 3.0.0-beta.8
   resolution: "@react-aria/toolbar@npm:3.0.0-beta.8"
@@ -5111,20 +4639,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: d54deabbcc0d574a7d681045c972b291ad9afed141414bb09c4358ed95b78a3a665c7ccf80d05525709d659c57fb02b2eb1e1759b8f556b439859c191e37dc0b
-  languageName: node
-  linkType: hard
-
-"@react-aria/tooltip@npm:^3.7.3":
-  version: 3.10.1
-  resolution: "@react-aria/tooltip@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: cf2d081247bdd061f1aa7da187c231482dc3e029cad54c478be6767bd892874bff5256fc427e97350d21ebcf728df1354e25dd60e7ceabbfbf4541fa9cba97f6
   languageName: node
   linkType: hard
 
@@ -5142,25 +4656,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: b1fba241a059100d8e9025d45611cd672b42ac7a895b5d8d6e6d7b91498d9180a314d7b5bd08d3f617cba8d10e62b1cdfc70f5470125fb9476037ce3c0eb8087
-  languageName: node
-  linkType: hard
-
-"@react-aria/tree@npm:3.0.0-alpha.0":
-  version: 3.0.0-alpha.0
-  resolution: "@react-aria/tree@npm:3.0.0-alpha.0"
-  dependencies:
-    "@react-aria/gridlist": ^3.8.0
-    "@react-aria/i18n": ^3.11.0
-    "@react-aria/selection": ^3.18.0
-    "@react-aria/utils": ^3.24.0
-    "@react-stately/tree": ^3.8.0
-    "@react-types/button": ^3.9.3
-    "@react-types/shared": ^3.23.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: 2829e3a0ef448d38df6c2e599798b14cf93c2ee48134040fa82bdd85ec40a6417d45e02293e91a93b64e373f93ff7451c140afebf3f70bd8ddcf679786af74b2
   languageName: node
   linkType: hard
 
@@ -5198,7 +4693,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-aria/utils@npm:^3.24.0":
+"@react-aria/utils@npm:^3.34.0":
   version: 3.34.1
   resolution: "@react-aria/utils@npm:3.34.1"
   dependencies:
@@ -5226,19 +4721,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: fb6f0073ee482930d5e89040a9ae9daa5a1d3c509ad92b27d1de3f4111405026c0efb7835c37327811f883ee5c38c5b0ada8c67d5d075640d1b0506f9296d430
-  languageName: node
-  linkType: hard
-
-"@react-aria/visually-hidden@npm:^3.8.11":
-  version: 3.9.1
-  resolution: "@react-aria/visually-hidden@npm:3.9.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-aria: ^3.48.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 0bea41e84d267402d27d17730c0834a21488c35d792bb91871051db02838e54c58b9fbd4e8b4abb64c6b151d59d6f69d6234448c2e04c3079e5cdb4a4e490d9e
   languageName: node
   linkType: hard
 
@@ -5277,59 +4759,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-spectrum/button@npm:^3.18.0":
-  version: 3.18.1
-  resolution: "@react-spectrum/button@npm:3.18.1"
-  dependencies:
-    "@adobe/react-spectrum": ^3.47.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 99054a1bccccc2934ff6389da4a5277c71e8d5baab3b5324dc9a86c601cb5d56235f7d6a98f3e569c60c8b6d2683de0231047cd61965f1e6612ea31f46a64bcb
-  languageName: node
-  linkType: hard
-
-"@react-spectrum/form@npm:^3.8.0":
-  version: 3.8.1
-  resolution: "@react-spectrum/form@npm:3.8.1"
-  dependencies:
-    "@adobe/react-spectrum": ^3.47.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: ce61e1d5652539b01fe29fd602206cca88a42c254dba7551e7ce618da67fdba114dac8c6e5057f710271088d1a694fd43ddae8f8446116fffacbf30fcb4f97c4
-  languageName: node
-  linkType: hard
-
-"@react-spectrum/slider@npm:^3.9.0":
-  version: 3.9.1
-  resolution: "@react-spectrum/slider@npm:3.9.1"
-  dependencies:
-    "@adobe/react-spectrum": ^3.47.0
-    "@swc/helpers": ^0.5.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 747044dac289c48b18eb93c5a7be5df018434487438b0351c311f396506ba55a76663d53b3cb9e2bc0c2243981c1f1656b921be3250aa131adabc0e8fa5c74ef
-  languageName: node
-  linkType: hard
-
-"@react-spectrum/table@npm:^3.18.0":
-  version: 3.18.1
-  resolution: "@react-spectrum/table@npm:3.18.1"
-  dependencies:
-    "@adobe/react-spectrum": ^3.47.0
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 65e7109274d2ee80b78bcae59f086a2bb7d8e4bca09ff96a71be668a60211f9d1203a98ac3b4898cbbd0b1ff8876c172b414f811983d98b6aa2e9b3d3df83c5d
-  languageName: node
-  linkType: hard
-
 "@react-spectrum/utils@npm:^3.11.1":
   version: 3.11.10
   resolution: "@react-spectrum/utils@npm:3.11.10"
@@ -5343,6 +4772,20 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 66fc189bb6923e63bf39572e1b6fbcae8f993655af95b86d307875f29cad5656a1dbb431967c215f1eb57d25e6c2f5e66d8cd15819b82b1c319787fd9291e7ca
+  languageName: node
+  linkType: hard
+
+"@react-spectrum/utils@npm:^3.13.0":
+  version: 3.13.1
+  resolution: "@react-spectrum/utils@npm:3.13.1"
+  dependencies:
+    "@adobe/react-spectrum": ^3.47.0
+    "@swc/helpers": ^0.5.0
+    react-aria: ^3.48.0
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
+    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
+  checksum: b22ef77e215e77fc3ce63a7b1dd9d54551dfdd8286fadcaacdc4c8f05cf164fb52f834a4c13d25ae7e162503afcfa90d2b443ae5336f31d7084a3a11c8f5638f
   languageName: node
   linkType: hard
 
@@ -5385,19 +4828,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 2e3a50cc687a353476bac7b0d4e0084a18993820404c9429c88ce14bd446e809b0117ab174c4f390c2348486e87971825c9cf9001e6810fba4593ef93dc91f54
-  languageName: node
-  linkType: hard
-
-"@react-stately/color@npm:^3.6.0":
-  version: 3.10.1
-  resolution: "@react-stately/color@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: b2f2d9d5a7a2023f9c9fabff5f2a59f0209af3bc024f7eab6e9580cc3ac953705edfd1eeb7268e2d35ca23550204417a810d0553e4efd57035ce8e316334802e
   languageName: node
   linkType: hard
 
@@ -5492,19 +4922,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-stately/form@npm:^3.0.2":
-  version: 3.3.1
-  resolution: "@react-stately/form@npm:3.3.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 12b9a4e83e40d1becac369f04f5ce4c35d4e37f88d6dd89c98c82b1fcb0f205c588804b17775d5ecd7ee43118c3f0e8d0405b58e2263edc1256e8de3b255fad2
-  languageName: node
-  linkType: hard
-
 "@react-stately/form@npm:^3.0.5":
   version: 3.0.5
   resolution: "@react-stately/form@npm:3.0.5"
@@ -5514,19 +4931,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 7b78d8ec2e5f4c2957e3fb5a0b12295dd30213cfdea56783a55d01ba0a54815f54a43b98e84e9fdda1a1da10d8f28e25b823a58724846eb5b571d058fcf9d295
-  languageName: node
-  linkType: hard
-
-"@react-stately/grid@npm:^3.12.0":
-  version: 3.12.1
-  resolution: "@react-stately/grid@npm:3.12.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: da7b868cc1bf9d556a57ca19be5cbc6d101a1ec7318676280b08d0e7224777fa706c738019dde18c6372611b189cbc00490d33c3344108f78d4d9f330f13e179
   languageName: node
   linkType: hard
 
@@ -5574,19 +4978,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 16e8fd6fe178dfe58e7c4b828367cf95b11a2d6300ebc72e514fa0654886d0b67c04e413ccd679ffb5769951e8ba2cb27bf677f44ce73bfbd831c5e0dcd24cae
-  languageName: node
-  linkType: hard
-
-"@react-stately/menu@npm:^3.7.0":
-  version: 3.10.1
-  resolution: "@react-stately/menu@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 16104dc5e9a87e02c7636ce80e044335444e930c65e8c78f355626aa4d63d0990df14a8db986bcff8dd0b9f58b05b3460869de65141c4e8f3559528679def959
   languageName: node
   linkType: hard
 
@@ -5704,32 +5095,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-stately/slider@npm:^3.8.0":
-  version: 3.8.1
-  resolution: "@react-stately/slider@npm:3.8.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 165be4ad8cfbd725c311a802b0134793fc3e93e6b7bee48e688822ba46c4abc789a1fb3ec2f99b72d795938092d4e173bbe39989b477e2eda0bbb90cbd4343cb
-  languageName: node
-  linkType: hard
-
-"@react-stately/table@npm:^3.11.7, @react-stately/table@npm:^3.16.0":
-  version: 3.16.1
-  resolution: "@react-stately/table@npm:3.16.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: d750ee7e9ea64a2f9e33a2e43f89efcc21a96e68c3717487550cf88ed6a7eae9a0e77f77b88f21d091b9877b469bcf868a9ea27288926ac13d2d7bd575f50049
-  languageName: node
-  linkType: hard
-
 "@react-stately/table@npm:^3.12.2":
   version: 3.12.2
   resolution: "@react-stately/table@npm:3.12.2"
@@ -5789,19 +5154,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-stately/tree@npm:^3.8.0":
-  version: 3.10.1
-  resolution: "@react-stately/tree@npm:3.10.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: a526aacd313324b54ab6297a45a86ff465870a383f6307c634b2270a2d671ab0cc9c9a3aaa7a56b28dcb4abaa123bc1c0c322206f788bf5363149ddec3460070
-  languageName: node
-  linkType: hard
-
 "@react-stately/tree@npm:^3.8.4":
   version: 3.8.4
   resolution: "@react-stately/tree@npm:3.8.4"
@@ -5814,19 +5166,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 807e58324ffe4ef02412af50c79f11ec530a95616ad6235f548ce118a879a9e674c464edfd81e035999f4cb6052d2bedaeda1d9df43c0073ad5240d11cf677d9
-  languageName: node
-  linkType: hard
-
-"@react-stately/utils@npm:^3.10.0":
-  version: 3.12.1
-  resolution: "@react-stately/utils@npm:3.12.1"
-  dependencies:
-    "@swc/helpers": ^0.5.0
-    react-stately: ^3.46.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: f8c0517e2cdafbc4563a3be4bdfe92e50244409209360eb1149712e712bfbd2ebd9ec1315377b73d48cd033d92020f3db63a59b676c12cc0ceb817e20378b6d0
   languageName: node
   linkType: hard
 
@@ -5866,20 +5205,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-types/button@npm:^3.9.3":
-  version: 3.16.0
-  resolution: "@react-types/button@npm:3.16.0"
-  dependencies:
-    "@react-aria/button": ^3.15.0
-    "@react-spectrum/button": ^3.18.0
-  peerDependencies:
-    "@react-spectrum/provider": ^3.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 6fb730ac4dee8d68b218156c3627480b1fcc0f32467d910566baab831d05838b3a030fb9a4ff1e1e1393297ad572286bb8dfe1a73addb85746b951a137d91ce4
-  languageName: node
-  linkType: hard
-
 "@react-types/button@npm:^3.9.6":
   version: 3.9.6
   resolution: "@react-types/button@npm:3.9.6"
@@ -5911,18 +5236,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: ac46f7fb37ea0b5942e5032c5317923fdcbe68ce853c1e2846d37a87a8b4ae4fba8934d1a3300b8f49f9c8ab470f42608e3fb9e965d9251e3b676acc01605936
-  languageName: node
-  linkType: hard
-
-"@react-types/color@npm:3.0.0-beta.24":
-  version: 3.0.0-beta.24
-  resolution: "@react-types/color@npm:3.0.0-beta.24"
-  dependencies:
-    "@react-types/shared": ^3.23.0
-    "@react-types/slider": ^3.7.2
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: 894371276ce5c2a3623b46ea50373d44443da978bdeaa30054a5a508feb150671610d2cb591fedc8d3d70c2e6c829d9e14f604e1c75f0b850828ad09960ca616
   languageName: node
   linkType: hard
 
@@ -5975,20 +5288,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-types/form@npm:^3.7.3":
-  version: 3.8.0
-  resolution: "@react-types/form@npm:3.8.0"
-  dependencies:
-    "@react-spectrum/form": ^3.8.0
-    "@react-types/shared": ^3.34.0
-  peerDependencies:
-    "@react-spectrum/provider": ^3.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 3a21eca4d31181284b6f67d7d938f7f6156f5a0e8adb409cb86e49072794a4d9289a4af70416ec081486525a16cf90904d8c5d993532980464aaa4d921378ac2
-  languageName: node
-  linkType: hard
-
 "@react-types/form@npm:^3.7.6":
   version: 3.7.6
   resolution: "@react-types/form@npm:3.7.6"
@@ -5997,19 +5296,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 53360897a0cb7b26eb6c2089ea3a26702979eda6d2e002c6edb8e1ca396711eb6e5480c2946591942e0fa89ce1b004b556ef45fc5e438ce3b8e78913ba94ba50
-  languageName: node
-  linkType: hard
-
-"@react-types/grid@npm:^3.2.5":
-  version: 3.4.0
-  resolution: "@react-types/grid@npm:3.4.0"
-  dependencies:
-    "@react-stately/grid": ^3.12.0
-  peerDependencies:
-    "@react-spectrum/provider": ^3.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: e1b8386fb34cfa818d19bcf2ad764163436747b6d68cd47ef95ea8949c752cc54e44a1540c1979a0b5a08571d4aaca65f973ca83e2089c7ac6352966bcc641bc
   languageName: node
   linkType: hard
 
@@ -6136,19 +5422,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-types/shared@npm:^3.23.0, @react-types/shared@npm:^3.34.0, @react-types/shared@npm:^3.37.1":
-  version: 3.37.1
-  resolution: "@react-types/shared@npm:3.37.1"
-  peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 36d8f792e5571fd8602b6c44fa27f3080d30eb19db1612f2ea4710c1b49f31555d76eddb2386c1f61855a8c163c35b75d86ee0d41466c2dbae64777f83877ea1
-  languageName: node
-  linkType: hard
-
 "@react-types/shared@npm:^3.24.1":
   version: 3.24.1
   resolution: "@react-types/shared@npm:3.24.1"
@@ -6164,21 +5437,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
   checksum: 7e0daa4802d950c4e562220cd081befbc53956be6bba6a247d7232875852a2e662774bce13c7fa4cf4cda001936e579e9957e29b296a67f3cfea6ea48dd8ec17
-  languageName: node
-  linkType: hard
-
-"@react-types/slider@npm:^3.7.2":
-  version: 3.9.0
-  resolution: "@react-types/slider@npm:3.9.0"
-  dependencies:
-    "@react-aria/slider": ^3.9.0
-    "@react-spectrum/slider": ^3.9.0
-    "@react-stately/slider": ^3.8.0
-  peerDependencies:
-    "@react-spectrum/provider": ^3.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: 9a28d4f8aa1a951ac67c521eeeeb2f105708001a937647c4e24181b9c6e56ca2cc968ad1505bf98333b264503fdb04f827069faa36ad9b6dd6fd41fd4beb5909
   languageName: node
   linkType: hard
 
@@ -6213,21 +5471,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: fe22e3cc6335c2a34c797eababbba9a5f43ce05bc3d92944cd78f5c5a4ef20cfb6d493c5e3e9ebd4f1b97ea405e6c33077ec76db065f0d63c4caae0ce51d99ae
-  languageName: node
-  linkType: hard
-
-"@react-types/table@npm:^3.9.4":
-  version: 3.14.0
-  resolution: "@react-types/table@npm:3.14.0"
-  dependencies:
-    "@react-spectrum/table": ^3.18.0
-    "@react-stately/table": ^3.16.0
-    "@react-types/shared": ^3.34.0
-  peerDependencies:
-    "@react-spectrum/provider": ^3.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  checksum: f8794a1b785d91f80f614eb107e421b4c7e60885aa869525530c0fa4f351a6ce06581ef98a8662940a14c6335d2482e3509d0edd42777797d69c9a30c053d995
   languageName: node
   linkType: hard
 
@@ -7958,7 +7201,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"clsx@npm:^2.0.0":
+"clsx@npm:^2.0.0, clsx@npm:^2.1.1":
   version: 2.1.1
   resolution: "clsx@npm:2.1.1"
   checksum: acd3e1ab9d8a433ecb3cc2f6a05ab95fe50b4a3cfc5ba47abb6cbf3754585fcb87b84e90c822a1f256c4198e3b41c7f6c391577ffc8678ad587fc0976b24fd57
@@ -11071,7 +10314,7 @@ __metadata:
     "@babel/plugin-syntax-export-namespace-from": ^7.8.3
     "@eeacms/volto-taxonomy": 6.0.5
     "@loadable/babel-plugin": 5.13.2
-    "@plone-collective/volto-contents-next": 0.5.5
+    "@plone-collective/volto-contents-next": "github:collective/volto-contents-next"
     "@plone-collective/volto-sentry": 1.0.1
     "@plone/scripts": 4.0.1
     "@release-it/conventional-changelog": ^9.0.3
@@ -13624,41 +12867,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-aria-components@npm:1.2.0":
-  version: 1.2.0
-  resolution: "react-aria-components@npm:1.2.0"
-  dependencies:
-    "@internationalized/date": ^3.5.3
-    "@internationalized/string": ^3.2.2
-    "@react-aria/color": 3.0.0-beta.32
-    "@react-aria/focus": ^3.17.0
-    "@react-aria/interactions": ^3.21.2
-    "@react-aria/menu": ^3.14.0
-    "@react-aria/toolbar": 3.0.0-beta.4
-    "@react-aria/tree": 3.0.0-alpha.0
-    "@react-aria/utils": ^3.24.0
-    "@react-stately/color": ^3.6.0
-    "@react-stately/menu": ^3.7.0
-    "@react-stately/table": ^3.11.7
-    "@react-stately/utils": ^3.10.0
-    "@react-types/color": 3.0.0-beta.24
-    "@react-types/form": ^3.7.3
-    "@react-types/grid": ^3.2.5
-    "@react-types/shared": ^3.23.0
-    "@react-types/table": ^3.9.4
-    "@swc/helpers": ^0.5.0
-    client-only: ^0.0.1
-    react-aria: ^3.33.0
-    react-stately: ^3.31.0
-    use-sync-external-store: ^1.2.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: 43319158c8574b2bcdaf69e0bfb6cd3599f1e5bee4f96f7c083dc061ebb3065dbde5b055614bbc0cce1760f80e619886098557356e9a7294294676e641155983
-  languageName: node
-  linkType: hard
-
-"react-aria-components@npm:1.22.1":
+"react-aria-components@npm:1.22.1, react-aria-components@npm:^1.17.0":
   version: 1.22.1
   resolution: "react-aria-components@npm:1.22.1"
   dependencies:
@@ -13713,54 +12922,6 @@ __metadata:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0
   checksum: 094e4b9f93e48a07280f82d0fc93a29fcfd5587fb399d8ff5b69a08058fa6f34a3b0b16bcc50fe212150b146dd75a043be5d5c078af11d6bbe05db554e624d4c
-  languageName: node
-  linkType: hard
-
-"react-aria@npm:3.33.0":
-  version: 3.33.0
-  resolution: "react-aria@npm:3.33.0"
-  dependencies:
-    "@internationalized/string": ^3.2.2
-    "@react-aria/breadcrumbs": ^3.5.12
-    "@react-aria/button": ^3.9.4
-    "@react-aria/calendar": ^3.5.7
-    "@react-aria/checkbox": ^3.14.2
-    "@react-aria/combobox": ^3.9.0
-    "@react-aria/datepicker": ^3.10.0
-    "@react-aria/dialog": ^3.5.13
-    "@react-aria/dnd": ^3.6.0
-    "@react-aria/focus": ^3.17.0
-    "@react-aria/gridlist": ^3.8.0
-    "@react-aria/i18n": ^3.11.0
-    "@react-aria/interactions": ^3.21.2
-    "@react-aria/label": ^3.7.7
-    "@react-aria/link": ^3.7.0
-    "@react-aria/listbox": ^3.12.0
-    "@react-aria/menu": ^3.14.0
-    "@react-aria/meter": ^3.4.12
-    "@react-aria/numberfield": ^3.11.2
-    "@react-aria/overlays": ^3.22.0
-    "@react-aria/progress": ^3.4.12
-    "@react-aria/radio": ^3.10.3
-    "@react-aria/searchfield": ^3.7.4
-    "@react-aria/select": ^3.14.4
-    "@react-aria/selection": ^3.18.0
-    "@react-aria/separator": ^3.3.12
-    "@react-aria/slider": ^3.7.7
-    "@react-aria/ssr": ^3.9.3
-    "@react-aria/switch": ^3.6.3
-    "@react-aria/table": ^3.14.0
-    "@react-aria/tabs": ^3.9.0
-    "@react-aria/tag": ^3.4.0
-    "@react-aria/textfield": ^3.14.4
-    "@react-aria/tooltip": ^3.7.3
-    "@react-aria/utils": ^3.24.0
-    "@react-aria/visually-hidden": ^3.8.11
-    "@react-types/shared": ^3.23.0
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-    react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0
-  checksum: 980f9da630ce10b590422242040ce83d498750e359c1b0c69af4b63565f1dc09828442b83d9ecfbaed051d2614de43981834015d9a7749e056fc8d3c173c6df9
   languageName: node
   linkType: hard
 
@@ -14135,26 +13296,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
   checksum: 9acd254179bb259c934a31596b0a8e178eeb1c417e4bbd00e6583a18ad1611a0a1fbdb18f568ce4cbea9adc202d7c3b0ef01b7050b29da0a180ffb94399c2719
-  languageName: node
-  linkType: hard
-
-"react-stately@npm:^3.31.0":
-  version: 3.52.0
-  resolution: "react-stately@npm:3.52.0"
-  dependencies:
-    "@internationalized/date": ^3.12.4
-    "@internationalized/number": ^3.6.10
-    "@internationalized/string": ^3.2.10
-    "@react-types/shared": ^3.37.1
-    "@swc/helpers": ^0.5.0
-    use-sync-external-store: ^1.6.0
-  peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 0d0b2dd3496436c83bcddf78205dfb8b41473cc37fd04cef9f86620a74e6c1acde0bdb70c67264c08d7a11a389137745ad9742e2c052df3452da1c135a56a691
   languageName: node
   linkType: hard
 
@@ -15693,6 +14834,44 @@ __metadata:
     string-width: ^4.2.3
     strip-ansi: ^6.0.1
   checksum: 61188652f53a980d1759ca460ca8dea5c5322aece3210457e7084882f053c2b6a870041295e08a82cb1d676e31b056406845d94b0abf3c79a4b104777bec413b
+  languageName: node
+  linkType: hard
+
+"tailwind-merge@npm:^3.5.0":
+  version: 3.7.0
+  resolution: "tailwind-merge@npm:3.7.0"
+  checksum: 9fde6a8881ea481c68fed030fa37f99e41f32b82610e9b4e3fd2de51f729f12efb4a7e7addae0b681dba328fa8a49c0448d7317594bf640f3611e08b5af1d275
+  languageName: node
+  linkType: hard
+
+"tailwind-variants@npm:^3.2.2":
+  version: 3.3.1
+  resolution: "tailwind-variants@npm:3.3.1"
+  peerDependencies:
+    tailwind-merge: ">=3.0.0"
+    tailwindcss: "*"
+  peerDependenciesMeta:
+    tailwind-merge:
+      optional: true
+    tailwindcss:
+      optional: true
+  checksum: 4eeae052f5a8d343a5c49df27566b3a847a4720b62d4d4a382c6d7a75d388894a3ca60ec4081b50153d57ec3616a92f57bbbaeac8fb547a81c3d983c9ad1bac1
+  languageName: node
+  linkType: hard
+
+"tailwindcss-animate@npm:^1.0.7":
+  version: 1.0.7
+  resolution: "tailwindcss-animate@npm:1.0.7"
+  peerDependencies:
+    tailwindcss: "*"
+  checksum: c1760983eb3fec0c8421e95082bf308e6845df43e2f90862386366e82545c801b26b4d189c4cd23d6915252b76d18005c8e5f591f8b119944c7fb8650d0f8bce
+  languageName: node
+  linkType: hard
+
+"tailwindcss@npm:^4.1.12":
+  version: 4.3.3
+  resolution: "tailwindcss@npm:4.3.3"
+  checksum: 26ed481f922a700e9f7b48de29d7d6ad07d1457a475d14391f9fca676b72e1aded478a60640e4104e8b04508659af0141f6ffbb14fe482eac7d418c511c7fa08
   languageName: node
   linkType: hard
 
