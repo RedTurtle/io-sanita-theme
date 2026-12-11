@@ -3750,9 +3750,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@plone-collective/volto-contents-next@github:collective/volto-contents-next":
-  version: 0.5.5
-  resolution: "@plone-collective/volto-contents-next@https://github.com/collective/volto-contents-next.git#commit=fa467cd1663cebeced49f4df505dadeeee777f43"
+"@plone-collective/volto-contents-next@npm:0.5.6":
+  version: 0.5.6
+  resolution: "@plone-collective/volto-contents-next@npm:0.5.6"
   dependencies:
     "@plone/components": ^4.2.1
     react-aria: ^3.33.0
@@ -3760,7 +3760,7 @@ __metadata:
     usehooks-ts: 3.1.0
   peerDependencies:
     "@plone/volto": ">=17.0.0"
-  checksum: 0d707ac7e47aef043843d39702b97e7626a57210fad2dce237f17eb0936bcc2f62728908253a009fe8eabf5f776b17f41c7eca6a402546926a51a89813579a0b
+  checksum: 6399345be4b7bd58276798802495bbb2d5fc1ce45cede239b8f02c7a335bf8bb568dcef4e24e5699866209386286a41eeb3054714ada58c1baf764c7f01d1ab5
   languageName: node
   linkType: hard
 
@@ -10314,7 +10314,7 @@ __metadata:
     "@babel/plugin-syntax-export-namespace-from": ^7.8.3
     "@eeacms/volto-taxonomy": 6.0.5
     "@loadable/babel-plugin": 5.13.2
-    "@plone-collective/volto-contents-next": "github:collective/volto-contents-next"
+    "@plone-collective/volto-contents-next": 0.5.6
     "@plone-collective/volto-sentry": 1.0.1
     "@plone/scripts": 4.0.1
     "@release-it/conventional-changelog": ^9.0.3
