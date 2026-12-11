@@ -69,7 +69,13 @@ iframe {
   border: none;
 }
 
-#text-body {
+// `.full-width` blocks (alert, listing with background) stay in the content
+// column in #text-body and in every blocks field of the views with the page
+// index (content types). That column is not centered in the window, so the
+// full-window band started under the index and overflowed on the right.
+// Pages without the index keep the full-window band.
+#text-body,
+#main-content-section.it-page-sections-container .richtext-blocks {
   .full-width {
     position: static;
     left: auto !important;
