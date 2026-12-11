@@ -1,81 +1,41 @@
 /*
  * Listing and alert blocks inside a blocks field (volto-blocks-widget) in
- * edit mode. io-sanita does not allow them in blocks fields, but a site theme
- * can add them to config.settings['volto-blocks-widget'].allowedBlocks: these
- * rules make them usable there.
- * In the cms-ui every `.public-ui .container` gets a fixed width computed on
- * the viewport (e.g. 723px), `.full-width` (alert, listing with "Mostra lo
- * sfondo del blocco") spans the whole window, and the grid columns follow the
- * viewport breakpoints. A blocks field is much narrower than the page, so
- * these blocks overflowed the field, covered the form tabs or showed cards a
- * few pixels wide. Here they fit the field, and their grid columns follow the
- * field width (container queries).
+ * edit mode.
  *
  * Author: Giulio Malaguti
  * Last modified: 2026-12-11
  */
 
-// Bootstrap column widths computed on the block width instead of the
-// viewport: undo the breakpoint widths, then apply them again with container
-// queries.
-@mixin columns-on-block-width {
-  container-type: inline-size;
-
-  @each $breakpoint, $min-width in $grid-breakpoints {
-    @if $min-width > 0 {
-      .row > [class*='col-#{$breakpoint}-'] {
-        width: 100%;
-        flex: 0 0 auto;
-      }
-    }
-  }
-
-  @for $i from 1 through $grid-columns {
-    .row > .col-#{$i} {
-      width: calc(100% * #{$i} / #{$grid-columns});
-    }
-  }
-
-  @each $breakpoint, $min-width in $grid-breakpoints {
-    @if $min-width > 0 {
-      @container (min-width: #{$min-width}) {
-        @for $i from 1 through $grid-columns {
-          .row > .col-#{$breakpoint}-#{$i} {
-            width: calc(100% * #{$i} / #{$grid-columns});
-          }
-        }
-      }
-    }
-  }
-}
-
-// `.full-width` inside the field, as #text-body does in the view
-// (io-sanita/_main.scss). The !important rules beat the `.full-width` ones,
-// which are !important too.
-@mixin fit-the-field {
-  right: auto;
-  left: auto;
-  width: auto !important;
-  margin-right: 0 !important;
-  margin-left: 0 !important;
-}
-
 body.cms-ui .blocks-widget .blocks-widget-container {
-  .block.listing {
-    @include columns-on-block-width;
-
-    .public-ui .container {
-      width: 100% !important;
-      margin-right: 0 !important;
-      margin-left: 0 !important;
+  .block.listing,
+  .block.alert_block {
+    .row > [class*='col-sm-'],
+    .row > [class*='col-md-'],
+    .row > [class*='col-lg-'],
+    .row > [class*='col-xl-'],
+    .row > [class*='col-xxl-'] {
+      width: 100%;
+      flex: 0 0 auto;
     }
   }
 
-  // Listing with "Mostra lo sfondo del blocco".
-  .block-editor-listing.full-width {
-    @include fit-the-field;
+  .block-editor-listing.full-width,
+  .block.alert_block .full-width {
+    right: auto;
+    left: auto;
+    width: auto !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
 
-    // _cms-ui.scss moves them inwards for the full-window band.
+  .block.listing .public-ui .container,
+  .block.alert_block .full-width > .container {
+    width: 100% !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .block-editor-listing.full-width {
     .drag.handle.wrapper {
       left: 0;
     }
@@ -84,76 +44,17 @@ body.cms-ui .blocks-widget .blocks-widget-container {
       right: 0;
     }
 
-    // The view has py-4; the cards must not touch the band edges.
     .block.listing:not(.inner) {
       padding: 1.5rem 1rem;
     }
   }
 
   .block.alert_block {
-    @include columns-on-block-width;
-
-    .full-width {
-      @include fit-the-field;
-
-      > .container {
-        width: 100% !important;
-        padding-right: 1.5rem !important;
-        padding-left: 1.5rem !important;
-        margin-right: 0 !important;
-        margin-left: 0 !important;
-      }
+    .full-width > .container {
+      padding-right: 1.5rem !important;
+      padding-left: 1.5rem !important;
     }
 
-    // The text editor toolbar would push the text column under the icon.
-    .row > .col {
-      min-width: 0;
-    }
-
-    // Heading sizes of the blocks fields in the view (.richtext-blocks).
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
-      font-family: var(--bs-font-sans-serif);
-      font-weight: 600;
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      line-height: 2rem;
-
-      @include media-breakpoint-up(sm) {
-        font-size: 1.75rem;
-      }
-    }
-
-    h3 {
-      font-size: 1.25rem;
-      line-height: 1.5rem;
-
-      @include media-breakpoint-up(sm) {
-        font-size: 1.5rem;
-        line-height: 2rem;
-      }
-    }
-
-    h4 {
-      font-size: 1rem;
-      line-height: 1.5rem;
-
-      @include media-breakpoint-up(sm) {
-        font-size: 1.125rem;
-      }
-    }
-
-    h5,
-    h6 {
-      font-size: 1rem;
-    }
-
-    // Publication status label: on one line when it fits the field.
     .manager-alert-info-dates {
       width: max-content;
       max-width: 100%;
