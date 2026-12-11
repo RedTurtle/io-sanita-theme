@@ -10352,7 +10352,7 @@ __metadata:
     typeface-roboto-mono: 1.1.13
     typeface-titillium-web: 1.1.13
     typescript: 5.3.3
-    volto-blocks-widget: "github:collective/volto-blocks-widget"
+    volto-blocks-widget: 3.4.13
     volto-data-grid-widget: 2.4.1
     volto-dropdownmenu: 4.1.6
     volto-editablefooter: 5.1.13
@@ -15496,12 +15496,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"volto-blocks-widget@github:collective/volto-blocks-widget":
-  version: 3.4.11
-  resolution: "volto-blocks-widget@https://github.com/collective/volto-blocks-widget.git#commit=33f7b0e7dc4a0e0e2ef74c7f333a1a8e8953a16a"
+"volto-blocks-widget@npm:3.4.13":
+  version: 3.4.13
+  resolution: "volto-blocks-widget@npm:3.4.13"
   peerDependencies:
     "@plone/volto": ">=16.0.0-alpha.38"
-  checksum: dbd1d52b276ae84da16d173bacb271d6a0f90e440923f5e1b6aa4901df4aa3d9af0268e6c902d527d207f6a4bcb5ba81eca28481b5d89f6da8b72ff734cfebe0
+  checksum: a0f97e5694d82448ebc89cdf2815ab7f6e6e61d7efe0b4880bf03d5b5c24bc4605ddd494cbeed74082e0e92a047ffcf06ed003639391a2ec3eb0089a447377e4
   languageName: node
   linkType: hard
 
