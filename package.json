@@ -125,7 +125,7 @@
     "typeface-lora": "1.1.13",
     "typeface-roboto-mono": "1.1.13",
     "typeface-titillium-web": "1.1.13",
-    "volto-blocks-widget": "github:collective/volto-blocks-widget",
+    "volto-blocks-widget": "3.4.13",
     "volto-data-grid-widget": "2.4.1",
     "volto-dropdownmenu": "4.1.6",
     "volto-editablefooter": "5.1.13",
