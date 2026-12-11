@@ -69,7 +69,8 @@ iframe {
   border: none;
 }
 
-#text-body {
+#text-body,
+#main-content-section.it-page-sections-container .richtext-blocks {
   .full-width {
     position: static;
     left: auto !important;

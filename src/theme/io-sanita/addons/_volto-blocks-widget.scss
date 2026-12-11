@@ -1,0 +1,65 @@
+/*
+ * Listing and alert blocks inside a blocks field (volto-blocks-widget) in
+ * edit mode.
+ *
+ * Author: Giulio Malaguti
+ * Last modified: 2026-12-11
+ */
+
+body.cms-ui .blocks-widget .blocks-widget-container {
+  .block.listing,
+  .block.alert_block {
+    .row > [class*='col-sm-'],
+    .row > [class*='col-md-'],
+    .row > [class*='col-lg-'],
+    .row > [class*='col-xl-'],
+    .row > [class*='col-xxl-'] {
+      width: 100%;
+      flex: 0 0 auto;
+    }
+  }
+
+  .block-editor-listing.full-width,
+  .block.alert_block .full-width {
+    right: auto;
+    left: auto;
+    width: auto !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .block.listing .public-ui .container,
+  .block.alert_block .full-width > .container {
+    width: 100% !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .block-editor-listing.full-width {
+    .drag.handle.wrapper {
+      left: 0;
+    }
+
+    .ui.delete-button {
+      right: 0;
+    }
+
+    .block.listing:not(.inner) {
+      padding: 1.5rem 1rem;
+    }
+  }
+
+  .block.alert_block {
+    .full-width > .container {
+      padding-right: 1.5rem !important;
+      padding-left: 1.5rem !important;
+    }
+
+    .manager-alert-info-dates {
+      width: max-content;
+      max-width: 100%;
+      padding-right: 1rem;
+      padding-left: 1rem;
+    }
+  }
+}
