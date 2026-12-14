@@ -79,6 +79,13 @@ iframe {
     margin-right: auto !important;
     margin-left: auto !important;
   }
+
+  // As wide as a centered video here: 16:9 instead of the fixed 480px height
+  // of the full-window band.
+  .block.video.full .video-inner.full-width > div {
+    height: 0;
+    padding-bottom: 56.25%;
+  }
 }
 
 .loading {

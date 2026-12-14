@@ -1,7 +1,7 @@
 /*
  * Blocks inside a blocks field (volto-blocks-widget) in edit mode: every
- * .full-width element stays in the field, listing and alert are laid out
- * for its width.
+ * .full-width element stays in the field, the full video keeps its 16:9
+ * ratio, listing and alert are laid out for the field width.
  *
  * Author: Giulio Malaguti
  * Last modified: 2026-12-14
@@ -37,6 +37,13 @@ body.cms-ui .blocks-widget .blocks-widget-container {
     width: 100% !important;
     margin-right: 0 !important;
     margin-left: 0 !important;
+  }
+
+  // As wide as a centered video here: 16:9 instead of the fixed 480px height
+  // of the full-window band.
+  .block.video.full .video-inner.full-width > div {
+    height: 0;
+    padding-bottom: 56.25%;
   }
 
   // Child combinators: only the controls of the full-width block itself, not
