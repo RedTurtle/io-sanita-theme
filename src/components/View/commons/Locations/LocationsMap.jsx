@@ -84,6 +84,9 @@ const LocationsMap = ({ center, locations }) => {
           showPopup={true}
           mapOptions={{
             scrollWheelZoom: false,
+            // OSMMap keeps the default maxZoom (18) of Leaflet's tile layer, which draws
+            // no tiles above it. Without this limit, fitting close markers could reach 19.
+            maxZoom: 18,
             // tap: false,
             // dragging: false,
           }}
