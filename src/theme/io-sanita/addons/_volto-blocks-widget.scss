@@ -1,9 +1,10 @@
 /*
- * Listing and alert blocks inside a blocks field (volto-blocks-widget) in
- * edit mode.
+ * Blocks inside a blocks field (volto-blocks-widget) in edit mode: every
+ * .full-width element stays in the field, listing and alert are laid out
+ * for its width.
  *
  * Author: Giulio Malaguti
- * Last modified: 2026-12-11
+ * Last modified: 2026-12-14
  */
 
 body.cms-ui .blocks-widget .blocks-widget-container {
@@ -19,34 +20,37 @@ body.cms-ui .blocks-widget .blocks-widget-container {
     }
   }
 
-  .block-editor-listing.full-width,
-  .block.alert_block .full-width {
+  // The full image is listed on its own: its .has-toolbar full-width rules
+  // are more specific than .full-width.
+  .full-width,
+  .block.image.align.full img.full-width {
     right: auto;
     left: auto;
-    width: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
     margin-right: 0 !important;
     margin-left: 0 !important;
   }
 
   .block.listing .public-ui .container,
-  .block.alert_block .full-width > .container {
+  .public-ui .full-width > .container {
     width: 100% !important;
     margin-right: 0 !important;
     margin-left: 0 !important;
   }
 
-  .block-editor-listing.full-width {
-    .drag.handle.wrapper {
-      left: 0;
-    }
+  // Child combinators: only the controls of the full-width block itself, not
+  // those of its sub-blocks.
+  .full-width > div > .drag.handle.wrapper {
+    left: 0;
+  }
 
-    .ui.delete-button {
-      right: 0;
-    }
+  .full-width > div > .drag.block.inner > .delete-button {
+    right: 0;
+  }
 
-    .block.listing:not(.inner) {
-      padding: 1.5rem 1rem;
-    }
+  .block-editor-listing.full-width .block.listing:not(.inner) {
+    padding: 1.5rem 1rem;
   }
 
   .block.alert_block {
