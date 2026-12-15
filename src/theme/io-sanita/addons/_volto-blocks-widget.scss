@@ -1,0 +1,76 @@
+/*
+ * Blocks inside a blocks field (volto-blocks-widget) in edit mode: every
+ * .full-width element stays in the field, the full video keeps its 16:9
+ * ratio, listing and alert are laid out for the field width.
+ *
+ * Author: Giulio Malaguti
+ * Last modified: 2026-12-14
+ */
+
+body.cms-ui .blocks-widget .blocks-widget-container {
+  .block.listing,
+  .block.alert_block {
+    .row > [class*='col-sm-'],
+    .row > [class*='col-md-'],
+    .row > [class*='col-lg-'],
+    .row > [class*='col-xl-'],
+    .row > [class*='col-xxl-'] {
+      width: 100%;
+      flex: 0 0 auto;
+    }
+  }
+
+  // The full image is listed on its own: its .has-toolbar full-width rules
+  // are more specific than .full-width.
+  .full-width,
+  .block.image.align.full img.full-width {
+    right: auto;
+    left: auto;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  .block.listing .public-ui .container,
+  .public-ui .full-width > .container {
+    width: 100% !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  // As wide as a centered video here: 16:9 instead of the fixed 480px height
+  // of the full-window band.
+  .block.video.full .video-inner.full-width > div {
+    height: 0;
+    padding-bottom: 56.25%;
+  }
+
+  // Child combinators: only the controls of the full-width block itself, not
+  // those of its sub-blocks.
+  .full-width > div > .drag.handle.wrapper {
+    left: 0;
+  }
+
+  .full-width > div > .drag.block.inner > .delete-button {
+    right: 0;
+  }
+
+  .block-editor-listing.full-width .block.listing:not(.inner) {
+    padding: 1.5rem 1rem;
+  }
+
+  .block.alert_block {
+    .full-width > .container {
+      padding-right: 1.5rem !important;
+      padding-left: 1.5rem !important;
+    }
+
+    .manager-alert-info-dates {
+      width: max-content;
+      max-width: 100%;
+      padding-right: 1rem;
+      padding-left: 1rem;
+    }
+  }
+}
