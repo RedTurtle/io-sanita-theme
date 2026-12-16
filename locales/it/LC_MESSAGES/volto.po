@@ -125,6 +125,16 @@ msgstr ""
 msgid "CardCategoryBottom_UO"
 msgstr ""
 
+#. Default: "Allinea immagine a destra"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageRight"
+msgstr "Allinea immagine a destra"
+
+#. Default: "Dimensione immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageSize"
+msgstr "Dimensione immagine"
+
 #. Default: "Apri in Google Maps"
 #: components/Cards/CardPlace/CardPlace
 msgid "CardPlace: view on googlemaps"
@@ -814,8 +824,9 @@ msgstr "Trascina qui un file per sostituire quello esistente"
 
 #. Default: "Digita la descrizione…"
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type description…"
-msgstr ""
+msgstr "Digita la descrizione…"
 
 #. Default: "Digita il testo…"
 #: components/Blocks/Alert/Edit
@@ -827,6 +838,7 @@ msgstr "Digita il testo…"
 #. Default: "Type the title…"
 #: components/Blocks/Callout/Edit
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type the title…"
 msgstr "Inserisci il titolo…"
 
@@ -1056,6 +1068,11 @@ msgstr ""
 #: components/Blocks/Icons/Sidebar
 msgid "alignCards"
 msgstr ""
+
+#. Default: "Testo alternativo per l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "altText"
+msgstr "Testo alternativo per l'immagine"
 
 #. Default: "Mostra l'immagine per tutti gli elementi"
 #: config/blocks/listing/ListingOptions/cardWithImageTemplate
@@ -1304,6 +1321,11 @@ msgstr ""
 msgid "bg_color"
 msgstr ""
 
+#. Default: "Immagine nel vecchio formato: caricane o selezionane una per sostituirla."
+#: components/Blocks/TextCard/BlockImage
+msgid "blockImage_legacy_notice"
+msgstr "Immagine nel vecchio formato: caricane o selezionane una per sostituirla."
+
 #. Default: "Colore di sfondo"
 #: config/blocks/listing/ListingOptions/defaultOptions
 msgid "block_bg_color"
@@ -1328,6 +1350,16 @@ msgstr ""
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style_highlight"
 msgstr ""
+
+#. Default: "Seleziona l'immagine da mostrare"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImage"
+msgstr "Seleziona l'immagine da mostrare"
+
+#. Default: "Mostra l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImageEnable"
+msgstr "Mostra l'immagine"
 
 #. Default: "Ultimo agg.to:"
 #: components/Cards/CardFile/CardFile
@@ -2319,9 +2351,10 @@ msgid "modulo_formati_alternativi"
 msgstr ""
 
 #. Default: "Non alterare le dimensioni naturali dell'immagine"
+#: components/Blocks/TextCard/Sidebar
 #: config/blocks/listing/ListingOptions/cardWithImageTemplate
 msgid "natural_image_size"
-msgstr ""
+msgstr "Non alterare le dimensioni naturali dell'immagine"
 
 #. Default: "Documenti"
 #: components/View/NewsItem/NewsItemDocumenti
@@ -4182,6 +4215,16 @@ msgstr ""
 #: components/View/Bando/BandoDate
 msgid "tempi_e_scadenze"
 msgstr ""
+
+#. Default: "Card"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_block"
+msgstr "Card"
+
+#. Default: "Nascondi il titolo"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_hide_title"
+msgstr "Nascondi il titolo"
 
 #. Default: "Inserisci un valore"
 #: components/Widgets/SearchFilters/TextFilter

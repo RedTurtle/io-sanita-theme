@@ -8,6 +8,7 @@ import alertSVG from '@plone/volto/icons/alert.svg';
 import emailSVG from '@plone/volto/icons/email.svg';
 import listArrowsSVG from '@plone/volto/icons/list-arrows.svg';
 import iconsBlockSVG from 'io-sanita-theme/icons/blocco-icone.svg';
+import textCardSVG from 'io-sanita-theme/icons/card-immagine.svg';
 
 import {
   AccordionView,
@@ -50,6 +51,8 @@ import {
   CardWithoutImageRssTemplateSkeleton,
   CardWithImageRssTemplate,
   CardWithImageRssTemplateSkeleton,
+  TextCardView,
+  TextCardEdit,
 } from 'io-sanita-theme/components/Blocks';
 import { AccordionLayoutSchema } from 'io-sanita-theme/components/Blocks/Accordion/Schema';
 import { schemaListing } from 'io-sanita-theme/components/Blocks/Listing/schema';
@@ -155,6 +158,42 @@ export const applyIoSanitaBlocksConfig = (config) => {
       view: CalloutView,
       edit: CalloutEdit,
       restricted: false,
+      mostUsed: false,
+      cloneData: cloneBlock,
+      security: {
+        addPermission: [],
+        view: [],
+      },
+      sidebarTab: 1,
+      blockHasOwnFocusManagement: true,
+    },
+    testo_riquadro_immagine: {
+      id: 'testo_riquadro_immagine',
+      title: 'Card',
+      icon: textCardSVG,
+      group: 'text',
+      view: TextCardView,
+      edit: TextCardEdit,
+      restricted: false,
+      mostUsed: false,
+      cloneData: cloneBlock,
+      security: {
+        addPermission: [],
+        view: [],
+      },
+      sidebarTab: 1,
+      blockHasOwnFocusManagement: true,
+    },
+    // Stesso blocco della card: resta registrato solo per mostrare e modificare
+    // i contenuti che già lo usano, non si può aggiungere (restricted).
+    testo_riquadro_semplice: {
+      id: 'testo_riquadro_semplice',
+      title: 'Card semplice',
+      icon: textCardSVG,
+      group: 'text',
+      view: TextCardView,
+      edit: TextCardEdit,
+      restricted: true,
       mostUsed: false,
       cloneData: cloneBlock,
       security: {

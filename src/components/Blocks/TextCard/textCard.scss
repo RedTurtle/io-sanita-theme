@@ -1,0 +1,36 @@
+@import 'io-sanita-theme/theme/bootstrap-italia-base-config';
+
+.text-card-block {
+  .card::after {
+    display: none;
+  }
+
+  .card-body-row {
+    margin: 0;
+
+    &.revert-row {
+      flex-direction: row-reverse;
+    }
+  }
+
+  .img-responsive-wrapper {
+    .img-wrapper img {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: #{map-get($grid-breakpoints, lg)}) {
+    .card-body-row {
+      flex-direction: column;
+
+      &.revert-row {
+        flex-direction: column;
+      }
+
+      .text-col {
+        width: 100%;
+        padding: 1rem 0 0 0 !important;
+      }
+    }
+  }
+}
