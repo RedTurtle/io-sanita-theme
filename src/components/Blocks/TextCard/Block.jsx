@@ -95,9 +95,7 @@ const Block = (props) => {
             {hasImage && (
               <Col className="my-1 px-0 image-col">
                 <div className="img-responsive-wrapper">
-                  <div
-                    className={cx({ 'img-responsive': !data?.sizeNatural })}
-                  >
+                  <div className={cx({ 'img-responsive': !data?.sizeNatural })}>
                     <figure className="img-wrapper">
                       <BlockImage
                         image={data.image}
