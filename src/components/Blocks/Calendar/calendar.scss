@@ -1,26 +1,15 @@
 @import 'io-sanita-theme/theme/bootstrap-italia-base-config';
 
 .calendar {
-  margin: 3rem 0;
-
   .full-width {
     height: auto;
   }
 
-  .template-header {
-    h2 {
-      font-size: 2rem;
-      line-height: 2rem;
-    }
-  }
-
   .calendar-header {
-    padding: 0.35rem;
-    background: $primary;
+    background: var(--bs-primary);
 
     h3 {
-      margin: 0 !important;
-      color: color-contrast($primary) !important;
+      color: var(--bs-primary-text);
     }
   }
 
@@ -69,8 +58,6 @@
   }
 
   .flex-container {
-    display: flex;
-    align-items: center;
     column-gap: 0.56em;
 
     .day {
@@ -79,19 +66,15 @@
     }
 
     .month-date {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-
       .day-week {
-        color: $gray-secondary;
-        font-family: $font-family-sans-serif;
+        color: var(--bs-gray-secondary);
+        font-family: var(--bs-font-sans-serif);
         font-weight: 400;
         text-transform: uppercase;
       }
 
       .month {
-        font-family: $font-family-sans-serif;
+        font-family: var(--bs-font-sans-serif);
         font-size: 0.9rem;
         font-weight: 600;
         text-transform: capitalize;
@@ -105,7 +88,6 @@
     }
 
     .scadenza_message {
-      color: $danger;
       font-size: 0.8em;
     }
 
@@ -134,13 +116,7 @@
     }
   }
 
-  .link-more-container {
-    margin-top: 6rem;
-  }
-
   @media (max-width: 600px) {
-    margin: 0;
-
     .calendar-body {
       .body {
         box-shadow: none;

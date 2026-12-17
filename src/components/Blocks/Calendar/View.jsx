@@ -6,7 +6,7 @@ import './calendar.scss';
 
 const View = ({ data, path, id }) => (
   <div className="block calendar-block full-width">
-    <div className="calendar">
+    <div className="calendar my-5">
       <Body data={data} path={getBaseUrl(path)} block={id} />
     </div>
   </div>

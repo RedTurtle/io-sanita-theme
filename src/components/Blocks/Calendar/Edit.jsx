@@ -13,7 +13,7 @@ const Edit = ({ data, block, onChangeBlock, selected, pathname }) => {
   const schema = CalendarSchema({ intl });
 
   return (
-    <div className="calendar public-ui">
+    <div className="calendar public-ui my-5">
       <Body
         data={data}
         block={block}

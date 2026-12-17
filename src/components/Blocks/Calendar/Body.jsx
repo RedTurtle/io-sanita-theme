@@ -111,8 +111,10 @@ const Body = ({ data, block, inEditMode, path, reactSlick }) => {
           </Row>
         )}
         <Card className="card-bg rounded">
-          <div className="text-center calendar-header rounded-top">
-            <h3 aria-live="polite">{monthName || <span>&nbsp;</span>}</h3>
+          <div className="text-center calendar-header rounded-top p-2">
+            <h3 className="m-0" aria-live="polite">
+              {monthName || <span>&nbsp;</span>}
+            </h3>
           </div>
           <div className="calendar-body">
             {days?.length > 0 ? (
@@ -147,7 +149,7 @@ const Body = ({ data, block, inEditMode, path, reactSlick }) => {
             )}
           </div>
         </Card>
-        <div className="link-more-container">
+        <div className="link-more-container mt-4">
           <LinkMore
             title={data.linkTitle}
             href={data.linkHref}

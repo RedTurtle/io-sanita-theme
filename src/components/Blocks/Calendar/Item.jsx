@@ -69,11 +69,16 @@ const Item = ({ day, path, query, block, inEditMode, data }) => {
 
   return (
     <div>
-      <div className="ps-3 flex-container">
+      <div className="ps-3 flex-container d-flex align-items-center">
         <div className={cx('day', { 'mb-3': inEditMode })}>
           {_day.format('DD')}
         </div>
-        <div className={cx('month-date', { 'ms-1': inEditMode })}>
+        <div className={cx('month-date d-flex flex-column justify-content-center',
+            {
+              'ms-1': inEditMode,
+            },
+          )}
+        >
           <div className="month">{_day.format('MMMM')}</div>
           <div className="day-week">{_day.format('ddd')}</div>
         </div>
@@ -116,7 +121,7 @@ const Item = ({ day, path, query, block, inEditMode, data }) => {
                     item[field] &&
                     _day.isSame(viewDate(intl.locale, item[field]), 'day'),
                 ).map((field) => (
-                  <div key={field} className="scadenza_message">
+                  <div key={field} className="scadenza_message text-danger">
                     {intl.formatMessage(messages[field])}
                   </div>
                 ))}
