@@ -110,6 +110,15 @@ const Body = ({ data, id, inEditMode, path, onChangeBlock, blocksConfig }) => {
     dispatchFilter({ type: 'reset' });
   }, [data]);
 
+  // Risultati mostrati subito, senza aspettare una ricerca dell'utente
+  useEffect(() => {
+    if (data.show_default_results) {
+      setCurrentPage(1);
+      doRequest(1);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data]);
+
   const filtersReducer = (state = getInitialState(), action) => {
     let newState = {
       ...state,
@@ -166,7 +175,12 @@ const Body = ({ data, id, inEditMode, path, onChangeBlock, blocksConfig }) => {
       })}
     >
       <Container className="px-4">
-        <div className="rounded bg-primary-lightest search-block-filters">
+        <div
+          className={cx(
+            'rounded search-block-filters',
+            data.bg_color || 'bg-primary-lightest',
+          )}
+        >
           <form
             onSubmit={(event) => {
               event.preventDefault();
@@ -211,7 +225,7 @@ const Body = ({ data, id, inEditMode, path, onChangeBlock, blocksConfig }) => {
                   })}
 
                 <Button
-                  color="primary"
+                  color={data.button_color || 'primary'}
                   icon={false}
                   className="my-0 my-lg-1"
                   aria-controls={resultsWrapperId}

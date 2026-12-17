@@ -260,6 +260,16 @@
 
 /*Blocchi di ricerca con la barra dei filtri (tipo SearchBandi)*/
 $search-input-color: #484848;
+
+// Sfondo scuro (SearchBandi, colore di sfondo "primario scuro"): i campi di
+// testo e date sono trasparenti, quindi gli si dà uno sfondo bianco
+.search-block-filters.bg-primary-dark {
+  .filter-wrapper.text-filter input,
+  .filter-wrapper.date-filter .DateRangePickerInput {
+    border-radius: 4px;
+    background-color: #fff;
+  }
+}
 .search-block-filters {
   .search-container {
     width: 100%;

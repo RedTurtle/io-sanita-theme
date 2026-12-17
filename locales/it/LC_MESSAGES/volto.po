@@ -2864,6 +2864,41 @@ msgstr ""
 msgid "search-showAllSections"
 msgstr ""
 
+#. Default: "Aspetto"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_appearance"
+msgstr "Aspetto"
+
+#. Default: "Colore di sfondo"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_bg_color"
+msgstr "Colore di sfondo"
+
+#. Default: "Colore primario scuro"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_bg_primary_dark"
+msgstr "Colore primario scuro"
+
+#. Default: "Colore primario chiaro"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_bg_primary_lightest"
+msgstr "Colore primario chiaro"
+
+#. Default: "Colore del bottone"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_button_color"
+msgstr "Colore del bottone"
+
+#. Default: "Mostra subito i risultati"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_show_default_results"
+msgstr "Mostra subito i risultati"
+
+#. Default: "Mostra i bandi all'apertura della pagina, prima che l'utente faccia una ricerca."
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_show_default_results_description"
+msgstr "Mostra i bandi all'apertura della pagina, prima che l'utente faccia una ricerca."
+
 #. Default: "Filtro per Categoria"
 #: components/Blocks/SearchBandi/DefaultFilters
 msgid "searchBlock_categoria_filter"
@@ -2947,11 +2982,6 @@ msgstr ""
 #. Default: "Secondario"
 #: components/Blocks/SearchBandi/Sidebar
 msgid "searchBlock_secondaryColor"
-msgstr ""
-
-#. Default: "Ternario"
-#: components/Blocks/SearchBandi/Sidebar
-msgid "searchBlock_tertiaryColor"
 msgstr ""
 
 #. Default: "Filtro di testo"
