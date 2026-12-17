@@ -33,7 +33,6 @@ const Edit = (props) => {
 Edit.propTypes = {
   data: PropTypes.objectOf(PropTypes.any).isRequired,
   block: PropTypes.string.isRequired,
-  type: PropTypes.string,
   selected: PropTypes.bool,
   onChangeBlock: PropTypes.func.isRequired,
 };

@@ -11,7 +11,6 @@ import { useHandleDetachedBlockFocus } from 'io-sanita-theme/helpers';
 import BlockImage, {
   hasBlockImage,
 } from 'io-sanita-theme/components/Blocks/TextCard/BlockImage';
-import { getCardFields } from 'io-sanita-theme/components/Blocks/TextCard/fields';
 
 const messages = defineMessages({
   card_title: {
@@ -34,13 +33,13 @@ const IMAGE_SIZES = {
 
 const TEXT_COL = { s: 'col-8', m: 'col-6', l: 'col-4' };
 
+const FIELDS = { title: 'image_card_title', content: 'image_card_content' };
+
 const Block = (props) => {
-  const { data, block, type, inEditMode, onChange, selected, ...otherProps } =
-    props;
+  const { data, block, inEditMode, onChange, selected, ...otherProps } = props;
   const intl = useIntl();
-  const fields = getCardFields(type ?? data?.['@type']);
-  const title = data?.[fields.title];
-  const content = data?.[fields.content];
+  const title = data?.[FIELDS.title];
+  const content = data?.[FIELDS.content];
   const sizeImage = data?.sizeImage || 's';
   const hasImage = !!data?.showImage && hasBlockImage(data?.image);
   // Solo nella card con immagine si può nascondere il titolo (e la linea).
@@ -48,7 +47,7 @@ const Block = (props) => {
 
   const { selectedField, setSelectedField } = useHandleDetachedBlockFocus(
     props,
-    titleHidden ? fields.content : fields.title,
+    titleHidden ? FIELDS.content : FIELDS.title,
   );
 
   const showTitle = !titleHidden && (inEditMode || !!title);
@@ -72,13 +71,13 @@ const Block = (props) => {
                     showToolbar={false}
                     data={data}
                     block={block}
-                    fieldName={fields.title}
-                    selected={selected && selectedField === fields.title}
+                    fieldName={FIELDS.title}
+                    selected={selected && selectedField === FIELDS.title}
                     onChangeBlock={(block, data) => onChange(data)}
                     placeholder={intl.formatMessage(messages.card_title)}
                     setSelected={setSelectedField}
                     focusNextField={() => {
-                      setSelectedField(fields.content);
+                      setSelectedField(FIELDS.content);
                     }}
                   />
                 ) : (
@@ -121,16 +120,16 @@ const Block = (props) => {
             >
               {inEditMode ? (
                 <div
-                  onClick={() => setSelectedField(fields.content)}
-                  onFocus={() => setSelectedField(fields.content)}
+                  onClick={() => setSelectedField(FIELDS.content)}
+                  onFocus={() => setSelectedField(FIELDS.content)}
                 >
                   <TextEditorWidget
                     {...otherProps}
                     showToolbar={true}
                     data={data}
                     block={block}
-                    fieldName={fields.content}
-                    selected={selected && selectedField === fields.content}
+                    fieldName={FIELDS.content}
+                    selected={selected && selectedField === FIELDS.content}
                     onChangeBlock={(block, data) => onChange(data)}
                     placeholder={intl.formatMessage(messages.card_content)}
                     setSelected={setSelectedField}
@@ -138,7 +137,7 @@ const Block = (props) => {
                       titleHidden
                         ? undefined
                         : () => {
-                            setSelectedField(fields.title);
+                            setSelectedField(FIELDS.title);
                           }
                     }
                   />
@@ -157,7 +156,6 @@ const Block = (props) => {
 Block.propTypes = {
   data: PropTypes.objectOf(PropTypes.any).isRequired,
   block: PropTypes.string,
-  type: PropTypes.string,
   inEditMode: PropTypes.bool,
   onChange: PropTypes.func,
   selected: PropTypes.bool,
