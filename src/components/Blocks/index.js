@@ -23,6 +23,11 @@ export const AlertView = loadable(() =>
   ),
 );
 export BreakView from 'io-sanita-theme/components/Blocks/Break/View';
+export const CalendarView = loadable(() =>
+  import(
+    /* webpackChunkName: "ISBlockCalendar" */ 'io-sanita-theme/components/Blocks/Calendar/View'
+  ),
+);
 export CalloutView from 'io-sanita-theme/components/Blocks/Callout/View';
 export const ContactsView = loadable(() =>
   import(
@@ -183,6 +188,12 @@ const SearchServiziProcedureEdit = loadable(() =>
   ),
 );
 
+const CalendarEdit = loadable(() =>
+  import(
+    /* webpackChunkName: "iosanita-manage" */ 'io-sanita-theme/components/Blocks/Calendar/Edit'
+  ),
+);
+
 const TopicsListEdit = loadable(() =>
   import(
     /* webpackChunkName: "iosanita-manage" */ 'io-sanita-theme/components/Blocks/TopicsList/Edit'
@@ -197,6 +208,7 @@ export {
   IconsEdit,
   AlertEdit,
   BreakEdit,
+  CalendarEdit,
   CalloutEdit,
   ContactsEdit,
   CTAEdit,

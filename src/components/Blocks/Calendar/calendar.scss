@@ -1,0 +1,150 @@
+@import 'io-sanita-theme/theme/bootstrap-italia-base-config';
+
+.calendar {
+  margin: 3rem 0;
+
+  .full-width {
+    height: auto;
+  }
+
+  .template-header {
+    h2 {
+      font-size: 2rem;
+      line-height: 2rem;
+    }
+  }
+
+  .calendar-header {
+    padding: 0.35rem;
+    background: $primary;
+
+    h3 {
+      margin: 0 !important;
+      color: color-contrast($primary) !important;
+    }
+  }
+
+  .slick-slider {
+    .slick-arrow {
+      &.slick-next {
+        right: -3.5rem;
+
+        @media (max-width: #{map-get($grid-breakpoints, md)}) {
+          right: -3rem;
+        }
+      }
+
+      &.slick-prev {
+        left: -3.5rem;
+
+        @media (max-width: #{map-get($grid-breakpoints, md)}) {
+          left: -3rem;
+        }
+      }
+    }
+  }
+
+  .calendar-body {
+    height: 368px;
+    padding: 0 1rem;
+
+    .body {
+      height: 368px;
+      padding: 1rem;
+      box-shadow: 10px 0 17px -10px rgba(0, 0, 0, 0.15);
+      overflow-y: auto;
+    }
+  }
+
+  .no-results {
+    display: block;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .card.card-bg {
+    &::after {
+      content: none;
+    }
+  }
+
+  .flex-container {
+    display: flex;
+    align-items: center;
+    column-gap: 0.56em;
+
+    .day {
+      font-size: 2.6rem;
+      font-weight: 400;
+    }
+
+    .month-date {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .day-week {
+        color: $gray-secondary;
+        font-family: $font-family-sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+      }
+
+      .month {
+        font-family: $font-family-sans-serif;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-transform: capitalize;
+      }
+    }
+  }
+
+  .calendar-item {
+    .calendar-type {
+      font-size: 0.9rem;
+    }
+
+    .scadenza_message {
+      color: $danger;
+      font-size: 0.8em;
+    }
+
+    .calendar-item-container {
+      display: flex;
+      align-items: center;
+
+      .item-img {
+        position: relative;
+        overflow: hidden;
+        height: 3.11rem;
+        flex: 0 0 3.11rem;
+        margin-right: 0.83em;
+
+        img {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          min-width: 100%;
+          min-height: 100%;
+          border-radius: 4px;
+          object-fit: cover;
+          transform: translate(-50%, -50%);
+        }
+      }
+    }
+  }
+
+  .link-more-container {
+    margin-top: 6rem;
+  }
+
+  @media (max-width: 600px) {
+    margin: 0;
+
+    .calendar-body {
+      .body {
+        box-shadow: none;
+      }
+    }
+  }
+}

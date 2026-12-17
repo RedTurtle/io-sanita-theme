@@ -7,6 +7,7 @@ import flashSVG from '@plone/volto/icons/flash.svg';
 import alertSVG from '@plone/volto/icons/alert.svg';
 import emailSVG from '@plone/volto/icons/email.svg';
 import listArrowsSVG from '@plone/volto/icons/list-arrows.svg';
+import calendarSVG from '@plone/volto/icons/calendar.svg';
 import iconsBlockSVG from 'io-sanita-theme/icons/blocco-icone.svg';
 
 import {
@@ -14,6 +15,8 @@ import {
   AccordionEdit,
   BreakView,
   BreakEdit,
+  CalendarView,
+  CalendarEdit,
   HTMLBlockSchema,
   SearchMapView,
   SearchMapEdit,
@@ -181,6 +184,22 @@ export const applyIoSanitaBlocksConfig = (config) => {
       },
       sidebarTab: 1,
       blockHasOwnFocusManagement: true,
+    },
+    calendar: {
+      id: 'calendar',
+      title: 'Calendario',
+      icon: calendarSVG,
+      group: 'common',
+      view: CalendarView,
+      edit: CalendarEdit,
+      restricted: false,
+      mostUsed: false,
+      cloneData: cloneBlock,
+      security: {
+        addPermission: [],
+        view: [],
+      },
+      sidebarTab: 1,
     },
     cta_block: {
       id: 'cta_block',

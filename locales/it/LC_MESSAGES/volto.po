@@ -1314,6 +1314,76 @@ msgstr ""
 msgid "breadcrumb"
 msgstr ""
 
+#. Default: "Calendario"
+#: components/Blocks/Calendar/schema
+msgid "calendar_block"
+msgstr "Calendario"
+
+#. Default: "Chiusura del procedimento"
+#: components/Blocks/Calendar/Item
+msgid "calendar_chiusura_procedimento_bando"
+msgstr "Chiusura del procedimento"
+
+#. Default: "Contenuto"
+#: components/Blocks/Calendar/schema
+msgid "calendar_content"
+msgstr "Contenuto"
+
+#. Default: "Inserire un filtro dal menù laterale per visualizzare i relativi risultati"
+#: components/Blocks/Calendar/Body
+msgid "calendar_insert_filter"
+msgstr "Inserire un filtro dal menù laterale per visualizzare i relativi risultati"
+
+#. Default: "Link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_href"
+msgstr "Link"
+
+#. Default: "Link ad altro"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_more"
+msgstr "Link ad altro"
+
+#. Default: "Titolo del link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_title"
+msgstr "Titolo del link"
+
+#. Default: "Nessun evento disponibile al momento"
+#: components/Blocks/Calendar/Body
+msgid "calendar_no_results"
+msgstr "Nessun evento disponibile al momento"
+
+#. Default: "Criteri"
+#: components/Blocks/Calendar/schema
+msgid "calendar_querystring"
+msgstr "Criteri"
+
+#. Default: "Scadenza dei termini per partecipare al bando"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_bando"
+msgstr "Scadenza dei termini per partecipare al bando"
+
+#. Default: "Termine per le richieste di chiarimenti"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_domande_bando"
+msgstr "Termine per le richieste di chiarimenti"
+
+#. Default: "Mostra lo sfondo del blocco"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_block_bg"
+msgstr "Mostra lo sfondo del blocco"
+
+#. Default: "Mostra le immagini di anteprima"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_preview_img"
+msgstr "Mostra le immagini di anteprima"
+
+#. Default: "Titolo"
+#: components/Blocks/Calendar/schema
+msgid "calendar_title"
+msgstr "Titolo"
+
 #. Default: "Stile"
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style"
