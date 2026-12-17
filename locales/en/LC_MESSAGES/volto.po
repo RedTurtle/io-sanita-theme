@@ -1321,11 +1321,6 @@ msgstr "View"
 msgid "bg_color"
 msgstr ""
 
-#. Default: "Immagine nel vecchio formato: caricane o selezionane una per sostituirla."
-#: components/Blocks/TextCard/BlockImage
-msgid "blockImage_legacy_notice"
-msgstr "Image in the old format: upload or select one to replace it."
-
 #. Default: "Colore di sfondo"
 #: config/blocks/listing/ListingOptions/defaultOptions
 msgid "block_bg_color"

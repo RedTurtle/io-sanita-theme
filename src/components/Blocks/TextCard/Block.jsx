@@ -33,7 +33,7 @@ const IMAGE_SIZES = {
 
 const TEXT_COL = { s: 'col-8', m: 'col-6', l: 'col-4' };
 
-const FIELDS = { title: 'image_card_title', content: 'image_card_content' };
+const FIELDS = { title: 'title', content: 'text' };
 
 const Block = (props) => {
   const { data, block, inEditMode, onChange, selected, ...otherProps } = props;
