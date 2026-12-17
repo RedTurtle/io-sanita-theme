@@ -1,7 +1,5 @@
 /**
  * Image helpers for the card block, that stores an image in its `image` field
- * (testo_riquadro_immagine, testo_riquadro_semplice).
- *
  * Supported formats:
  * - legacy: an object with the base64 file embedded
  *   `{ data, encoding, 'content-type', filename }`

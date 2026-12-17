@@ -184,25 +184,6 @@ export const applyIoSanitaBlocksConfig = (config) => {
       sidebarTab: 1,
       blockHasOwnFocusManagement: true,
     },
-    // Stesso blocco della card: resta registrato solo per mostrare e modificare
-    // i contenuti che già lo usano, non si può aggiungere (restricted).
-    testo_riquadro_semplice: {
-      id: 'testo_riquadro_semplice',
-      title: 'Card semplice',
-      icon: textCardSVG,
-      group: 'text',
-      view: TextCardView,
-      edit: TextCardEdit,
-      restricted: true,
-      mostUsed: false,
-      cloneData: cloneBlock,
-      security: {
-        addPermission: [],
-        view: [],
-      },
-      sidebarTab: 1,
-      blockHasOwnFocusManagement: true,
-    },
     contacts: {
       id: 'contacts',
       title: 'Contatti',
@@ -421,7 +402,6 @@ export const applyIoSanitaBlocksConfig = (config) => {
         (block) => block !== 'maps',
       ),
       'break',
-      'testo_riquadro_semplice',
       'testo_riquadro_immagine',
       'callout_block',
       'rssBlock',
