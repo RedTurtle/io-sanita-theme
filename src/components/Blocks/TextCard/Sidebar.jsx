@@ -12,7 +12,6 @@ import ImageWidget from '@plone/volto/components/manage/Widgets/ImageWidget';
 import {
   getImageItem,
   toImageValue,
-  LegacyImageNotice,
 } from 'io-sanita-theme/components/Blocks/TextCard/BlockImage';
 
 const messages = defineMessages({
@@ -61,7 +60,6 @@ const Sidebar = ({ data, block, onChange }) => {
       </header>
       <Accordion className="form">
         <Accordion.Content active={true}>
-          <LegacyImageNotice image={data.image} />
           <ImageWidget
             id="image"
             block={block}

@@ -8,7 +8,7 @@ import alertSVG from '@plone/volto/icons/alert.svg';
 import emailSVG from '@plone/volto/icons/email.svg';
 import listArrowsSVG from '@plone/volto/icons/list-arrows.svg';
 import iconsBlockSVG from 'io-sanita-theme/icons/blocco-icone.svg';
-import textCardSVG from 'io-sanita-theme/icons/card-immagine.svg';
+import textCardSVG from 'io-sanita-theme/icons/text-card.svg';
 
 import {
   AccordionView,
@@ -167,8 +167,8 @@ export const applyIoSanitaBlocksConfig = (config) => {
       sidebarTab: 1,
       blockHasOwnFocusManagement: true,
     },
-    testo_riquadro_immagine: {
-      id: 'testo_riquadro_immagine',
+    text_card: {
+      id: 'text_card',
       title: 'Card',
       icon: textCardSVG,
       group: 'text',
@@ -402,7 +402,7 @@ export const applyIoSanitaBlocksConfig = (config) => {
         (block) => block !== 'maps',
       ),
       'break',
-      'testo_riquadro_immagine',
+      'text_card',
       'callout_block',
       'rssBlock',
       'repeatableContentBlock',
