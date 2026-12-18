@@ -7,13 +7,17 @@ import flashSVG from '@plone/volto/icons/flash.svg';
 import alertSVG from '@plone/volto/icons/alert.svg';
 import emailSVG from '@plone/volto/icons/email.svg';
 import listArrowsSVG from '@plone/volto/icons/list-arrows.svg';
+import calendarSVG from '@plone/volto/icons/calendar.svg';
 import iconsBlockSVG from 'io-sanita-theme/icons/blocco-icone.svg';
+import textCardSVG from 'io-sanita-theme/icons/text-card.svg';
 
 import {
   AccordionView,
   AccordionEdit,
   BreakView,
   BreakEdit,
+  CalendarView,
+  CalendarEdit,
   HTMLBlockSchema,
   SearchMapView,
   SearchMapEdit,
@@ -50,6 +54,8 @@ import {
   CardWithoutImageRssTemplateSkeleton,
   CardWithImageRssTemplate,
   CardWithImageRssTemplateSkeleton,
+  TextCardView,
+  TextCardEdit,
 } from 'io-sanita-theme/components/Blocks';
 import { AccordionLayoutSchema } from 'io-sanita-theme/components/Blocks/Accordion/Schema';
 import { schemaListing } from 'io-sanita-theme/components/Blocks/Listing/schema';
@@ -164,6 +170,23 @@ export const applyIoSanitaBlocksConfig = (config) => {
       sidebarTab: 1,
       blockHasOwnFocusManagement: true,
     },
+    text_card: {
+      id: 'text_card',
+      title: 'Card',
+      icon: textCardSVG,
+      group: 'text',
+      view: TextCardView,
+      edit: TextCardEdit,
+      restricted: false,
+      mostUsed: false,
+      cloneData: cloneBlock,
+      security: {
+        addPermission: [],
+        view: [],
+      },
+      sidebarTab: 1,
+      blockHasOwnFocusManagement: true,
+    },
     contacts: {
       id: 'contacts',
       title: 'Contatti',
@@ -181,6 +204,22 @@ export const applyIoSanitaBlocksConfig = (config) => {
       },
       sidebarTab: 1,
       blockHasOwnFocusManagement: true,
+    },
+    calendar: {
+      id: 'calendar',
+      title: 'Calendario',
+      icon: calendarSVG,
+      group: 'common',
+      view: CalendarView,
+      edit: CalendarEdit,
+      restricted: false,
+      mostUsed: false,
+      cloneData: cloneBlock,
+      security: {
+        addPermission: [],
+        view: [],
+      },
+      sidebarTab: 1,
     },
     cta_block: {
       id: 'cta_block',
@@ -382,8 +421,7 @@ export const applyIoSanitaBlocksConfig = (config) => {
         (block) => block !== 'maps',
       ),
       'break',
-      'testo_riquadro_semplice',
-      'testo_riquadro_immagine',
+      'text_card',
       'callout_block',
       'rssBlock',
       'repeatableContentBlock',

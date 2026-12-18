@@ -125,6 +125,16 @@ msgstr "Event"
 msgid "CardCategoryBottom_UO"
 msgstr "Operational unit"
 
+#. Default: "Allinea immagine a destra"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageRight"
+msgstr "Align image to the right"
+
+#. Default: "Dimensione immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageSize"
+msgstr "Image size"
+
 #. Default: "Apri in Google Maps"
 #: components/Cards/CardPlace/CardPlace
 msgid "CardPlace: view on googlemaps"
@@ -814,8 +824,9 @@ msgstr "Drop the file here to replace existing file"
 
 #. Default: "Digita la descrizione…"
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type description…"
-msgstr ""
+msgstr "Type description…"
 
 #. Default: "Digita il testo…"
 #: components/Blocks/Alert/Edit
@@ -827,8 +838,9 @@ msgstr ""
 #. Default: "Type the title…"
 #: components/Blocks/Callout/Edit
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type the title…"
-msgstr ""
+msgstr "Type the title…"
 
 #. Default: "Unauthorized"
 #: components/Unauthorized/Unauthorized
@@ -1056,6 +1068,11 @@ msgstr ""
 #: components/Blocks/Icons/Sidebar
 msgid "alignCards"
 msgstr ""
+
+#. Default: "Testo alternativo per l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "altText"
+msgstr "Alternative text for the image"
 
 #. Default: "Mostra l'immagine per tutti gli elementi"
 #: config/blocks/listing/ListingOptions/cardWithImageTemplate
@@ -1314,6 +1331,76 @@ msgstr ""
 msgid "breadcrumb"
 msgstr "Navigation path"
 
+#. Default: "Calendario"
+#: components/Blocks/Calendar/schema
+msgid "calendar_block"
+msgstr "Calendar"
+
+#. Default: "Chiusura del procedimento"
+#: components/Blocks/Calendar/Item
+msgid "calendar_chiusura_procedimento_bando"
+msgstr "Closing of the procedure"
+
+#. Default: "Contenuto"
+#: components/Blocks/Calendar/schema
+msgid "calendar_content"
+msgstr "Content"
+
+#. Default: "Inserire un filtro dal menù laterale per visualizzare i relativi risultati"
+#: components/Blocks/Calendar/Body
+msgid "calendar_insert_filter"
+msgstr "Add a filter from the sidebar to show the results"
+
+#. Default: "Link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_href"
+msgstr "Link"
+
+#. Default: "Link ad altro"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_more"
+msgstr "Link more"
+
+#. Default: "Titolo del link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_title"
+msgstr "Link title"
+
+#. Default: "Nessun evento disponibile al momento"
+#: components/Blocks/Calendar/Body
+msgid "calendar_no_results"
+msgstr "No events available at the moment"
+
+#. Default: "Criteri"
+#: components/Blocks/Calendar/schema
+msgid "calendar_querystring"
+msgstr "Criteria"
+
+#. Default: "Scadenza dei termini per partecipare al bando"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_bando"
+msgstr "Deadline to take part in the call"
+
+#. Default: "Termine per le richieste di chiarimenti"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_domande_bando"
+msgstr "Deadline for requests for clarification"
+
+#. Default: "Mostra lo sfondo del blocco"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_block_bg"
+msgstr "Show block background"
+
+#. Default: "Mostra le immagini di anteprima"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_preview_img"
+msgstr "Show preview images"
+
+#. Default: "Titolo"
+#: components/Blocks/Calendar/schema
+msgid "calendar_title"
+msgstr "Title"
+
 #. Default: "Stile"
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style"
@@ -1328,6 +1415,16 @@ msgstr ""
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style_highlight"
 msgstr ""
+
+#. Default: "Seleziona l'immagine da mostrare"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImage"
+msgstr "Select the image to show"
+
+#. Default: "Mostra l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImageEnable"
+msgstr "Show image"
 
 #. Default: "Ultimo agg.to:"
 #: components/Cards/CardFile/CardFile
@@ -1842,6 +1939,11 @@ msgstr ""
 msgid "end"
 msgstr "Event end"
 
+#. Default: "Pagina non trovata"
+#: overrideTranslations
+msgid "error404title"
+msgstr "Page not found"
+
 #. Default: "Url dell'evento"
 #: components/View/Evento/EventoUlterioriInformazioni
 msgid "event_url"
@@ -2319,9 +2421,10 @@ msgid "modulo_formati_alternativi"
 msgstr "Alternative formats"
 
 #. Default: "Non alterare le dimensioni naturali dell'immagine"
+#: components/Blocks/TextCard/Sidebar
 #: config/blocks/listing/ListingOptions/cardWithImageTemplate
 msgid "natural_image_size"
-msgstr ""
+msgstr "Do not alter the natural size of the image"
 
 #. Default: "Documenti"
 #: components/View/NewsItem/NewsItemDocumenti
@@ -2864,6 +2967,16 @@ msgstr ""
 msgid "search-showAllSections"
 msgstr ""
 
+#. Default: "Mostra subito i risultati"
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_show_default_results"
+msgstr "Show results immediately"
+
+#. Default: "Mostra i bandi all'apertura della pagina, prima che l'utente faccia una ricerca."
+#: components/Blocks/SearchBandi/Sidebar
+msgid "searchBandi_show_default_results_description"
+msgstr "Show the calls when the page opens, before the user searches."
+
 #. Default: "Filtro per Categoria"
 #: components/Blocks/SearchBandi/DefaultFilters
 msgid "searchBlock_categoria_filter"
@@ -2947,11 +3060,6 @@ msgstr ""
 #. Default: "Secondario"
 #: components/Blocks/SearchBandi/Sidebar
 msgid "searchBlock_secondaryColor"
-msgstr ""
-
-#. Default: "Ternario"
-#: components/Blocks/SearchBandi/Sidebar
-msgid "searchBlock_tertiaryColor"
 msgstr ""
 
 #. Default: "Filtro di testo"
@@ -4182,6 +4290,16 @@ msgstr ""
 #: components/View/Bando/BandoDate
 msgid "tempi_e_scadenze"
 msgstr "Times and deadlines"
+
+#. Default: "Card"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_block"
+msgstr "Card"
+
+#. Default: "Nascondi il titolo"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_hide_title"
+msgstr "Hide title"
 
 #. Default: "Inserisci un valore"
 #: components/Widgets/SearchFilters/TextFilter

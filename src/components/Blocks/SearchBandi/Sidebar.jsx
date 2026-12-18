@@ -26,9 +26,14 @@ const messages = defineMessages({
     id: 'searchBlock_secondaryColor',
     defaultMessage: 'Secondario',
   },
-  tertiary: {
-    id: 'searchBlock_tertiaryColor',
-    defaultMessage: 'Ternario',
+  show_default_results: {
+    id: 'searchBandi_show_default_results',
+    defaultMessage: 'Mostra subito i risultati',
+  },
+  show_default_results_description: {
+    id: 'searchBandi_show_default_results_description',
+    defaultMessage:
+      "Mostra i bandi all'apertura della pagina, prima che l'utente faccia una ricerca.",
   },
   filter_one: {
     id: 'searchBlock_filter_one',
@@ -196,6 +201,17 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
             id="sort_order"
             title={intl.formatMessage(messages.sort_order)}
             value={data.sort_order ? data.sort_order : false}
+            onChange={(name, checked) => {
+              onChangeBlock(block, { ...data, [name]: checked });
+            }}
+          />
+          <CheckboxWidget
+            id="show_default_results"
+            title={intl.formatMessage(messages.show_default_results)}
+            description={intl.formatMessage(
+              messages.show_default_results_description,
+            )}
+            value={!!data.show_default_results}
             onChange={(name, checked) => {
               onChangeBlock(block, { ...data, [name]: checked });
             }}

@@ -2,9 +2,8 @@
 body.public-ui.contenttype-lrf:not(.section-search) {
   .documentFirstHeading,
   .PageHeaderWrapper {
-    height: 0;
+    @include visually-hidden;
     margin: 0 !important;
-    visibility: hidden;
   }
   #briciole {
     display: none;
@@ -16,9 +15,8 @@ body.subsite.subsite-root:not(.section-search) {
   .public-ui {
     .documentFirstHeading,
     .PageHeaderWrapper {
-      height: 0;
+      @include visually-hidden;
       margin: 0 !important;
-      visibility: hidden;
     }
     #briciole {
       display: none;
