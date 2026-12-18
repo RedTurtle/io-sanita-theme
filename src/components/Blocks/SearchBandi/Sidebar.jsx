@@ -26,14 +26,6 @@ const messages = defineMessages({
     id: 'searchBlock_secondaryColor',
     defaultMessage: 'Secondario',
   },
-  appearance: {
-    id: 'searchBandi_appearance',
-    defaultMessage: 'Aspetto',
-  },
-  button_color: {
-    id: 'searchBandi_button_color',
-    defaultMessage: 'Colore del bottone',
-  },
   show_default_results: {
     id: 'searchBandi_show_default_results',
     defaultMessage: 'Mostra subito i risultati',
@@ -115,7 +107,6 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
 
   /* Accordions active */
   const [activeAccFilters, setActiveAccFilters] = useState(true);
-  const [activeAccAppearance, setActiveAccAppearance] = useState(true);
 
   const FiltersConfigFN = blocksConfig['searchBandi'].filtersConfig;
 
@@ -128,7 +119,7 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
     filtersConfig[k].label,
   ]);
 
-  const buttonColors = [
+  const colors = [
     ['primary', intl.formatMessage(messages.primary)],
     ['secondary', intl.formatMessage(messages.secondary)],
   ];
@@ -240,33 +231,6 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
         </div>
       </Segment>
       <Accordion fluid styled className="form">
-        <Accordion.Title
-          active={activeAccAppearance}
-          index={0}
-          onClick={() => setActiveAccAppearance(!activeAccAppearance)}
-        >
-          {intl.formatMessage(messages.appearance)}
-          {activeAccAppearance ? (
-            <Icon name={upSVG} size="20px" />
-          ) : (
-            <Icon name={downSVG} size="20px" />
-          )}
-        </Accordion.Title>
-        <Accordion.Content active={activeAccAppearance}>
-          <Segment padded>
-            <div className="ui form">
-              <SelectWidget
-                id="button_color"
-                title={intl.formatMessage(messages.button_color)}
-                value={data.button_color}
-                onChange={(name, value) => {
-                  onChangeBlock(block, { ...data, [name]: value });
-                }}
-                choices={buttonColors}
-              />
-            </div>
-          </Segment>
-        </Accordion.Content>
         <Accordion.Title
           active={activeAccFilters}
           index={1}

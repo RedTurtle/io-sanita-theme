@@ -2899,16 +2899,6 @@ msgstr ""
 msgid "search-showAllSections"
 msgstr ""
 
-#. Default: "Aspetto"
-#: components/Blocks/SearchBandi/Sidebar
-msgid "searchBandi_appearance"
-msgstr ""
-
-#. Default: "Colore del bottone"
-#: components/Blocks/SearchBandi/Sidebar
-msgid "searchBandi_button_color"
-msgstr ""
-
 #. Default: "Mostra subito i risultati"
 #: components/Blocks/SearchBandi/Sidebar
 msgid "searchBandi_show_default_results"

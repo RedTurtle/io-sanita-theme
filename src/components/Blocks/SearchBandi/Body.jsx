@@ -220,7 +220,7 @@ const Body = ({ data, id, inEditMode, path, onChangeBlock, blocksConfig }) => {
                   })}
 
                 <Button
-                  color={data.button_color || 'primary'}
+                  color="primary"
                   icon={false}
                   className="my-0 my-lg-1"
                   aria-controls={resultsWrapperId}
