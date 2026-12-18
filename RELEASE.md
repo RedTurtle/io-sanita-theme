@@ -41,6 +41,12 @@
 - ...
  -->
 
+## Versione x.x.x (xx/xx/xxxx)
+
+## Novità
+
+- Nel blocco 'Cerca bandi' è stata aggiunta l'opzione per mostare i risulati di default al caricamento della pagina.
+
 ## Versione 2.39.0 (16/11/2026)
 
 ### Novità
