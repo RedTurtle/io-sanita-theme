@@ -73,7 +73,9 @@ const Item = ({ day, path, query, block, inEditMode, data }) => {
         <div className={cx('day', { 'mb-3': inEditMode })}>
           {_day.format('DD')}
         </div>
-        <div className={cx('month-date d-flex flex-column justify-content-center',
+        <div
+          className={cx(
+            'month-date d-flex flex-column justify-content-center',
             {
               'ms-1': inEditMode,
             },
