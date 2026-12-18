@@ -3,7 +3,7 @@
  */
 import 'slick-carousel/slick/slick.css';
 import 'io-sanita-theme/components/slick-carousel/slick/slick-theme.css';
-import { Col, Container, Row } from 'design-react-kit';
+
 import {
   ListingImage,
   ListingContainer,

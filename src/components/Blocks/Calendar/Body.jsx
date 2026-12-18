@@ -97,7 +97,12 @@ const Body = ({ data, block, inEditMode, path, reactSlick }) => {
         'bg-primary-lightest py-5': data.show_block_bg,
       })}
     >
-      <Container className="px-4">
+      <SliderContainer
+                  className={cx({
+                    'px-4 px-md-0': !full_width,
+                    'full-width': full_width,
+                  })}
+                >
         {data.title && (
           <Row className="template-header">
             <Col>

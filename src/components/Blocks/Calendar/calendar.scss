@@ -7,12 +7,16 @@
 
   .calendar-header {
     background: var(--bs-primary);
+    color: var(--bs-primary-text);
 
     h3 {
-      color: var(--bs-primary-text);
+      color: currentColor !important;
     }
   }
 
+  .card.card-bg.rounded {
+    overflow: visible !important;
+  }
   .slick-slider {
     .slick-arrow {
       &.slick-next {
@@ -31,14 +35,21 @@
         }
       }
     }
+    .slick-dots {
+      position: unset;
+      margin-bottom: -2rem;
+    }
   }
 
   .calendar-body {
-    height: 368px;
+    // height: 368px;
     padding: 0 1rem;
 
-    .body {
+    .slick-list {
       height: 368px;
+    }
+    .body {
+      //height: 368px;
       padding: 1rem;
       box-shadow: 10px 0 17px -10px rgba(0, 0, 0, 0.15);
       overflow-y: auto;
