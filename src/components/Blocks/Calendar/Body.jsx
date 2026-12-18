@@ -11,6 +11,7 @@ import {
   NextArrow,
   PrevArrow,
   SingleSlideWrapper,
+  SliderContainer,
 } from 'io-sanita-theme/components';
 import { viewDate } from 'io-sanita-theme/helpers';
 import { getCalendarResults } from 'io-sanita-theme/actions';
@@ -19,6 +20,8 @@ import {
   buildCalendarQuery,
   dayToISO,
 } from 'io-sanita-theme/components/Blocks/Calendar/utils';
+
+import { ListingContainer } from 'io-sanita-theme/components/Blocks';
 
 const messages = defineMessages({
   insert_filter: {
@@ -92,71 +95,76 @@ const Body = ({ data, block, inEditMode, path, reactSlick }) => {
   };
 
   return (
-    <div
-      className={cx('full-width', {
-        'bg-primary-lightest py-5': data.show_block_bg,
-      })}
-    >
-    
-        {data.title && (
-          <Row className="template-header">
-            <Col>
-              <h2
-                className={cx('mb-4', { 'mt-5': !data.show_block_bg })}
-                id={`${block}-title`}
-              >
-                {data.title}
-              </h2>
-            </Col>
-          </Row>
-        )}
-        <Card className="card-bg rounded">
-          <div className="text-center calendar-header rounded-top p-2">
-            <h3 className="m-0" aria-live="polite">
-              {monthName || <span>&nbsp;</span>}
-            </h3>
-          </div>
-          <div className="calendar-body">
-            {days?.length > 0 ? (
-              <CarouselWrapper>
-                <Slider {...settings}>
-                  {days.map((day, index) => (
-                    <SingleSlideWrapper
-                      index={index}
-                      key={day}
-                      className="body"
-                    >
-                      <Item
-                        data={data}
-                        day={day}
-                        query={query}
-                        path={path}
-                        block={block}
-                        inEditMode={inEditMode}
-                      />
-                    </SingleSlideWrapper>
-                  ))}
-                </Slider>
-              </CarouselWrapper>
-            ) : (
-              <span className="no-results">
-                {intl.formatMessage(
-                  inEditMode
-                    ? messages.insert_filter
-                    : messages.calendar_no_results,
+    <div id={`outside-slider-${block}`}>
+      <div
+        className={cx('full-width', {
+          'bg-primary-lightest py-3 py-md-5': data.show_block_bg,
+        })}
+      >
+        <Container className="px-4">
+          {data.title && (
+            <Row className="template-header">
+              <Col>
+                <h2
+                  className={cx('mb-4', { 'mt-5': !data.show_block_bg })}
+                  id={`${block}-title`}
+                >
+                  {data.title}
+                </h2>
+              </Col>
+            </Row>
+          )}
+
+          <SliderContainer className="px-4 px-md-0" id={'slider_' + block}>
+            <Card className="card-bg rounded no-after">
+              <div className="text-center calendar-header rounded-top p-2">
+                <h3 className="m-0" aria-live="polite">
+                  {monthName || <span>&nbsp;</span>}
+                </h3>
+              </div>
+              <div className="calendar-body">
+                {days?.length > 0 ? (
+                  <CarouselWrapper>
+                    <Slider {...settings}>
+                      {days.map((day, index) => (
+                        <SingleSlideWrapper
+                          index={index}
+                          key={day}
+                          className="body"
+                        >
+                          <Item
+                            data={data}
+                            day={day}
+                            query={query}
+                            path={path}
+                            block={block}
+                            inEditMode={inEditMode}
+                          />
+                        </SingleSlideWrapper>
+                      ))}
+                    </Slider>
+                  </CarouselWrapper>
+                ) : (
+                  <span className="no-results">
+                    {intl.formatMessage(
+                      inEditMode
+                        ? messages.insert_filter
+                        : messages.calendar_no_results,
+                    )}
+                  </span>
                 )}
-              </span>
-            )}
+              </div>
+            </Card>
+          </SliderContainer>
+          <div className="link-more-container mt-4">
+            <LinkMore
+              title={data.linkTitle}
+              href={data.linkHref}
+              className="my-4"
+            />
           </div>
-        </Card>
-        <div className="link-more-container mt-4">
-          <LinkMore
-            title={data.linkTitle}
-            href={data.linkHref}
-            className="my-4"
-          />
-        </div>
-      </Container>
+        </Container>
+      </div>
     </div>
   );
 };
