@@ -46,6 +46,7 @@
 ### Novità
 
 - Aggiunta l'opzione "Nascondi/Mostra" ai blocchi, che consente al redattore di nascondere o visualizzare alcuni blocchi contenuti nella pagina con un semplice click.
+- Aggiunto il blocco 'Card di testo' per realizzare card con contenuto testuale libero con o senza immagine.
 
 ## Versione 2.38.2 (20/10/2026)
 
