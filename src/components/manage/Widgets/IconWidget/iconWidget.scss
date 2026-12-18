@@ -52,7 +52,11 @@
   }
 }
 
-#sidebar-properties {
+// The sidebar is too narrow for the select, the text field and the preview
+// side by side: the block settings are in #sidebar-properties, the fields of
+// a blocks-enabled content (as the `icona` field) in #sidebar-metadata
+#sidebar-properties,
+#sidebar-metadata {
   .select-icon-widget-wrapper {
     .select-icon-widget-wrapper-inside {
       flex-direction: column;
