@@ -26,9 +26,22 @@ const messages = defineMessages({
     id: 'searchBlock_secondaryColor',
     defaultMessage: 'Secondario',
   },
-  tertiary: {
-    id: 'searchBlock_tertiaryColor',
-    defaultMessage: 'Ternario',
+  appearance: {
+    id: 'searchBandi_appearance',
+    defaultMessage: 'Aspetto',
+  },
+  button_color: {
+    id: 'searchBandi_button_color',
+    defaultMessage: 'Colore del bottone',
+  },
+  show_default_results: {
+    id: 'searchBandi_show_default_results',
+    defaultMessage: 'Mostra subito i risultati',
+  },
+  show_default_results_description: {
+    id: 'searchBandi_show_default_results_description',
+    defaultMessage:
+      "Mostra i bandi all'apertura della pagina, prima che l'utente faccia una ricerca.",
   },
   filter_one: {
     id: 'searchBlock_filter_one',
@@ -102,6 +115,7 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
 
   /* Accordions active */
   const [activeAccFilters, setActiveAccFilters] = useState(true);
+  const [activeAccAppearance, setActiveAccAppearance] = useState(true);
 
   const FiltersConfigFN = blocksConfig['searchBandi'].filtersConfig;
 
@@ -114,7 +128,7 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
     filtersConfig[k].label,
   ]);
 
-  const colors = [
+  const buttonColors = [
     ['primary', intl.formatMessage(messages.primary)],
     ['secondary', intl.formatMessage(messages.secondary)],
   ];
@@ -200,6 +214,17 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
               onChangeBlock(block, { ...data, [name]: checked });
             }}
           />
+          <CheckboxWidget
+            id="show_default_results"
+            title={intl.formatMessage(messages.show_default_results)}
+            description={intl.formatMessage(
+              messages.show_default_results_description,
+            )}
+            value={!!data.show_default_results}
+            onChange={(name, checked) => {
+              onChangeBlock(block, { ...data, [name]: checked });
+            }}
+          />
           <ObjectBrowserWidget
             id="location"
             title={intl.formatMessage(messages.location_to_search)}
@@ -215,6 +240,33 @@ const Sidebar = ({ block, data, onChangeBlock, required, blocksConfig }) => {
         </div>
       </Segment>
       <Accordion fluid styled className="form">
+        <Accordion.Title
+          active={activeAccAppearance}
+          index={0}
+          onClick={() => setActiveAccAppearance(!activeAccAppearance)}
+        >
+          {intl.formatMessage(messages.appearance)}
+          {activeAccAppearance ? (
+            <Icon name={upSVG} size="20px" />
+          ) : (
+            <Icon name={downSVG} size="20px" />
+          )}
+        </Accordion.Title>
+        <Accordion.Content active={activeAccAppearance}>
+          <Segment padded>
+            <div className="ui form">
+              <SelectWidget
+                id="button_color"
+                title={intl.formatMessage(messages.button_color)}
+                value={data.button_color}
+                onChange={(name, value) => {
+                  onChangeBlock(block, { ...data, [name]: value });
+                }}
+                choices={buttonColors}
+              />
+            </div>
+          </Segment>
+        </Accordion.Content>
         <Accordion.Title
           active={activeAccFilters}
           index={1}
