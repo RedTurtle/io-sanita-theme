@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Plone\n"
-"POT-Creation-Date: 2026-09-24T14:50:40.426Z\n"
+"POT-Creation-Date: 2026-12-17T14:37:09.736Z\n"
 "Last-Translator: Plone i18n <plone-i18n@lists.sourceforge.net>\n"
 "Language-Team: Plone i18n <plone-i18n@lists.sourceforge.net>\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -125,6 +125,16 @@ msgstr ""
 #. Default: "Unità operativa"
 #: components/Cards/common/CardCategoryBottom
 msgid "CardCategoryBottom_UO"
+msgstr ""
+
+#. Default: "Allinea immagine a destra"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageRight"
+msgstr ""
+
+#. Default: "Dimensione immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "CardImageSize"
 msgstr ""
 
 #. Default: "Apri in Google Maps"
@@ -816,6 +826,7 @@ msgstr ""
 
 #. Default: "Digita la descrizione…"
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type description…"
 msgstr ""
 
@@ -829,6 +840,7 @@ msgstr ""
 #. Default: "Type the title…"
 #: components/Blocks/Callout/Edit
 #: components/Blocks/CTA/Block
+#: components/Blocks/TextCard/Block
 msgid "Type the title…"
 msgstr ""
 
@@ -1057,6 +1069,11 @@ msgstr ""
 #: components/Blocks/Icons/schema
 #: components/Blocks/Icons/Sidebar
 msgid "alignCards"
+msgstr ""
+
+#. Default: "Testo alternativo per l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "altText"
 msgstr ""
 
 #. Default: "Mostra l'immagine per tutti gli elementi"
@@ -1329,6 +1346,16 @@ msgstr ""
 #. Default: "In evidenza"
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style_highlight"
+msgstr ""
+
+#. Default: "Seleziona l'immagine da mostrare"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImage"
+msgstr ""
+
+#. Default: "Mostra l'immagine"
+#: components/Blocks/TextCard/Sidebar
+msgid "cardImageEnable"
 msgstr ""
 
 #. Default: "Ultimo agg.to:"
@@ -2326,6 +2353,7 @@ msgid "modulo_formati_alternativi"
 msgstr ""
 
 #. Default: "Non alterare le dimensioni naturali dell'immagine"
+#: components/Blocks/TextCard/Sidebar
 #: config/blocks/listing/ListingOptions/cardWithImageTemplate
 msgid "natural_image_size"
 msgstr ""
@@ -4188,6 +4216,16 @@ msgstr ""
 #. Default: "Tempi e scadenze"
 #: components/View/Bando/BandoDate
 msgid "tempi_e_scadenze"
+msgstr ""
+
+#. Default: "Card"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_block"
+msgstr ""
+
+#. Default: "Nascondi il titolo"
+#: components/Blocks/TextCard/Sidebar
+msgid "text_card_hide_title"
 msgstr ""
 
 #. Default: "Inserisci un valore"
