@@ -1333,6 +1333,76 @@ msgstr ""
 msgid "breadcrumb"
 msgstr ""
 
+#. Default: "Calendario"
+#: components/Blocks/Calendar/schema
+msgid "calendar_block"
+msgstr ""
+
+#. Default: "Chiusura del procedimento"
+#: components/Blocks/Calendar/Item
+msgid "calendar_chiusura_procedimento_bando"
+msgstr ""
+
+#. Default: "Contenuto"
+#: components/Blocks/Calendar/schema
+msgid "calendar_content"
+msgstr ""
+
+#. Default: "Inserire un filtro dal menù laterale per visualizzare i relativi risultati"
+#: components/Blocks/Calendar/Body
+msgid "calendar_insert_filter"
+msgstr ""
+
+#. Default: "Link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_href"
+msgstr ""
+
+#. Default: "Link ad altro"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_more"
+msgstr ""
+
+#. Default: "Titolo del link"
+#: components/Blocks/Calendar/schema
+msgid "calendar_link_title"
+msgstr ""
+
+#. Default: "Nessun evento disponibile al momento"
+#: components/Blocks/Calendar/Body
+msgid "calendar_no_results"
+msgstr ""
+
+#. Default: "Criteri"
+#: components/Blocks/Calendar/schema
+msgid "calendar_querystring"
+msgstr ""
+
+#. Default: "Scadenza dei termini per partecipare al bando"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_bando"
+msgstr ""
+
+#. Default: "Termine per le richieste di chiarimenti"
+#: components/Blocks/Calendar/Item
+msgid "calendar_scadenza_domande_bando"
+msgstr ""
+
+#. Default: "Mostra lo sfondo del blocco"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_block_bg"
+msgstr ""
+
+#. Default: "Mostra le immagini di anteprima"
+#: components/Blocks/Calendar/schema
+msgid "calendar_show_preview_img"
+msgstr ""
+
+#. Default: "Titolo"
+#: components/Blocks/Calendar/schema
+msgid "calendar_title"
+msgstr ""
+
 #. Default: "Stile"
 #: components/Blocks/Callout/Sidebar
 msgid "callout_style"

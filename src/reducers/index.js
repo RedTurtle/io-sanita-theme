@@ -9,8 +9,7 @@ import {
   searchResultsReducer,
 } from './searchReducers';
 // import { searchResultsReducer } from './searchResultsReducer';
-// import { calendarSearchReducer } from './calendarSearchReducer';
-// import { calendarDaySearchReducer } from './calendarDaySearchReducer';
+import { calendarSearch, calendarDaySearch } from './calendar';
 // import { amministrazioneTrasparenteTree } from './amministrazioneTrasparenteTree';
 // import { dettagliProcedimento } from './dettagliProcedimento';
 import { modulisticaItems } from './modulistica';
@@ -32,8 +31,8 @@ const reducers = {
   searchFilters: searchFiltersReducer,
   tassonomieSearch: tassonomieSearchReducer,
   searchResults: searchResultsReducer,
-  // calendarSearch: calendarSearchReducer,
-  // calendarDaySearch: calendarDaySearchReducer,
+  calendarSearch,
+  calendarDaySearch,
   // amministrazioneTrasparenteTree: amministrazioneTrasparenteTree,
   // dettagliProcedimento: dettagliProcedimento,
   modulisticaItems,
