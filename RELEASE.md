@@ -45,6 +45,7 @@
 
 ## Novità
 
+- Nel blocco 'Cerca bandi' è stata aggiunta l'opzione per mostare i risulati di default al caricamento della pagina.
 - Aggiunto il blocco 'Card di testo' per realizzare card con contenuto testuale libero con o senza immagine.
 - Aggiunto il blocco 'Calendario' per realizzare un calendario che mostra eventi.
 
