@@ -9,7 +9,7 @@ import cx from 'classnames';
 
 import UniversalLink from '@plone/volto/components/manage/UniversalLink/UniversalLink';
 
-import { getComponentWithFallback } from 'io-sanita-theme/helpers';
+import { getComponentWithFallback, viewDate } from 'io-sanita-theme/helpers';
 
 import { CardFeatured } from 'io-sanita-theme/components';
 import {
@@ -27,6 +27,7 @@ const HighlightedContentTemplate = (props) => {
     linkHref,
     show_block_bg,
     id_lighthouse,
+    show_date,
   } = props;
   const intl = useIntl();
 
@@ -44,6 +45,15 @@ const HighlightedContentTemplate = (props) => {
         }).component;
 
         const readMoreHref = linkHref?.[0]?.['@id'];
+
+        // "Show the date": publication date for every content type. Events
+        // keep the start-end range CardFeatured computes when date is unset,
+        // as does every item when the option is off.
+        const date =
+          show_date && item['@type'] !== 'Event' && item.effective ? (
+            <span>{viewDate(intl.locale, item.effective, 'DD MMMM YYYY')}</span>
+          ) : undefined;
+
         return (
           <>
             <CardFeatured
@@ -52,6 +62,7 @@ const HighlightedContentTemplate = (props) => {
               titleTag="h2"
               titleDataElement={id_lighthouse}
               isEditMode={isEditMode}
+              date={date}
               className={cx({ 'has-link-more': readMoreHref })}
               otherChildren={{
                 afterTitle: isEventAppointment ? (
@@ -89,6 +100,7 @@ HighlightedContentTemplate.propTypes = {
   linkHref: PropTypes.any,
   isEditMode: PropTypes.bool,
   title: PropTypes.string,
+  show_date: PropTypes.bool,
 };
 
 export default HighlightedContentTemplate;
