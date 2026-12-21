@@ -3837,6 +3837,11 @@ msgstr ""
 msgid "show_category"
 msgstr ""
 
+#. Default: "Mostra la data"
+#: config/blocks/listing/ListingOptions/utils
+msgid "show_date"
+msgstr ""
+
 #. Default: "Mostra la descrizione"
 #: config/blocks/listing/ListingOptions/utils
 msgid "show_description"

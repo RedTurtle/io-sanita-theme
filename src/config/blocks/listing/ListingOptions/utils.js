@@ -9,6 +9,10 @@ const messages = defineMessages({
     id: 'hide_dates',
     defaultMessage: 'Nascondi le date',
   },
+  show_date: {
+    id: 'show_date',
+    defaultMessage: 'Mostra la data',
+  },
   show_section: {
     id: 'show_section',
     defaultMessage: 'Mostra la sezione',

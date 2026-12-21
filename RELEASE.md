@@ -48,6 +48,7 @@
 - Nel blocco 'Cerca bandi' è stata aggiunta l'opzione per mostare i risulati di default al caricamento della pagina.
 - Aggiunto il blocco 'Card di testo' per realizzare card con contenuto testuale libero con o senza immagine.
 - Aggiunto il blocco 'Calendario' per realizzare un calendario che mostra eventi.
+- Nel blocco 'Elenco' con variazione 'Contenuto in evidenza' è stata aggiunta l'opzione 'Mostra la data', che mostra la data di pubblicazione di ogni contenuto in fondo alla card, accanto al tipo. Per gli eventi resta il periodo di svolgimento.
 
 ## Versione 2.39.0 (16/11/2026)
 
