@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Plone\n"
-"POT-Creation-Date: 2026-12-17T16:00:19.541Z\n"
+"POT-Creation-Date: 2026-12-21T09:19:35.727Z\n"
 "Last-Translator: Plone i18n <plone-i18n@lists.sourceforge.net>\n"
 "Language-Team: Plone i18n <plone-i18n@lists.sourceforge.net>\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -227,6 +227,11 @@ msgstr ""
 #. Default: "Delete table"
 #: overrideTranslations
 msgid "Delete table"
+msgstr ""
+
+#. Default: "Depth"
+#: overrideTranslations
+msgid "Depth"
 msgstr ""
 
 #. Default: "Descrizione..."
