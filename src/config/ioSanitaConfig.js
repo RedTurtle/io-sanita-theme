@@ -113,6 +113,9 @@ export default function applyConfig(config) {
     verticalFormTabs: true,
     showTags: false,
     showRelatedItems: false,
+    // Content types whose view renders its own breadcrumbs: the global ones
+    // are not shown for them. Empty here: site themes add their types.
+    customBreadcrumbsContentTypes: [],
     showSelfRegistration: false,
     useEmailAsLogin: false,
     defaultPageSize: 24,

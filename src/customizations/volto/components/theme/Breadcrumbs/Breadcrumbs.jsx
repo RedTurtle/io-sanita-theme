@@ -6,6 +6,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { useSelector } from 'react-redux';
+import config from '@plone/volto/registry';
 
 import { Breadcrumbs as ItaliaBreadcrumbs } from 'io-sanita-theme/components';
 
@@ -14,7 +15,10 @@ const Breadcrumbs = ({ pathname }) => {
 
   const content = useSelector((state) => state.content?.data);
 
-  const CT_CustomBreadcrumbs = ['Pagina Argomento']; //don't display breadcrumbs for this content-types. They will be displayed by content-type view if needed.
+  // Don't display the breadcrumbs for these content types: their view
+  // renders them if needed (config.settings.customBreadcrumbsContentTypes)
+  const CT_CustomBreadcrumbs =
+    config.settings.customBreadcrumbsContentTypes ?? [];
   if (CT_CustomBreadcrumbs?.indexOf(content?.['@type']) >= 0) {
     return null;
   }
