@@ -227,6 +227,11 @@ msgstr "Rimuovi riga"
 msgid "Delete table"
 msgstr "Rimuovi la tabella"
 
+#. Default: "Depth"
+#: overrideTranslations
+msgid "Depth"
+msgstr "Profondità di ricerca"
+
 #. Default: "Descrizione..."
 #: components/Blocks/Contacts/Edit
 #: components/Blocks/Hero/Edit
