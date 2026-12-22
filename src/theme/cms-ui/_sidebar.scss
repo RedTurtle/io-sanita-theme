@@ -89,5 +89,33 @@ body.cms-ui {
         font-size: 15px;
       }
     }
+
+    .query-widget {
+      .fields:has(> .location-object-browser) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+
+        > .main-fields-wrapper,
+        .reference-widget-depth {
+          grid-column: 1 / -1;
+        }
+
+        > button.ui.button {
+          align-self: center;
+          padding-top: 0;
+          padding-bottom: 0;
+          grid-column: 2;
+          grid-row: 2;
+        }
+      }
+
+      .location-object-browser {
+        display: contents;
+      }
+
+      .reference-widget-depth .wrapper > label {
+        hyphens: manual;
+      }
+    }
   }
 }
