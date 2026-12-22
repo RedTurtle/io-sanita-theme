@@ -1,0 +1,1 @@
+Lo skeleton del template "Mappa" del blocco elenco andava in errore (`ReferenceError: Row is not defined`) durante il caricamento dei risultati se il blocco aveva un titolo, ad esempio quando si modificano i criteri in edit. Ora importa `Row` e `Col` da `design-react-kit` e mostra il titolo una sola volta.

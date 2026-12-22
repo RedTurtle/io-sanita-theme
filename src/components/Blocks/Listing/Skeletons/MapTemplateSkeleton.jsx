@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-
+import { Row, Col } from 'design-react-kit';
 import { ListingContainer } from 'io-sanita-theme/components/Blocks';
 
 const MapTemplateSkeleton = (props) => {
@@ -26,7 +26,6 @@ const MapTemplateSkeleton = (props) => {
               </Col>
             </Row>
           )}
-          {title && <h2 className="mb-4">{title}</h2>}
 
           <div className="mb-4">
             <div className="map-skeleton"></div>
