@@ -68,6 +68,11 @@ defineMessages({
     id: 'Clear dates',
     defaultMessage: 'Pulisci i campi',
   },
+  // Volto core QueryWidget, location criterion: not translated upstream
+  queryWidgetDepth: {
+    id: 'Depth',
+    defaultMessage: 'Depth',
+  },
   //volto-feedback-italia
   feedback_clear_proceeding: {
     id: 'feedback_clear_proceeding',

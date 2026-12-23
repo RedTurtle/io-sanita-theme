@@ -227,6 +227,11 @@ msgstr ""
 msgid "Delete table"
 msgstr ""
 
+#. Default: "Depth"
+#: overrideTranslations
+msgid "Depth"
+msgstr ""
+
 #. Default: "Descrizione..."
 #: components/Blocks/Contacts/Edit
 #: components/Blocks/Hero/Edit
@@ -3833,6 +3838,11 @@ msgstr "Share"
 #. Default: "Mostra la categoria"
 #: config/blocks/listing/ListingOptions/utils
 msgid "show_category"
+msgstr ""
+
+#. Default: "Mostra la data"
+#: config/blocks/listing/ListingOptions/utils
+msgid "show_date"
 msgstr ""
 
 #. Default: "Mostra la descrizione"

@@ -58,6 +58,7 @@ import {
   addCarouselTemplateOptions,
   addAttachmentCardTemplateOptions,
   addTableTemplateOptions,
+  templatesOptions,
   // addRibbonCardTemplateOptions,
   // addBandiInEvidenceTemplateOptions,
 
@@ -113,7 +114,15 @@ const iosanitaListingVariations = [
     skeleton: HighlightedContentTemplateSkeleton,
     schemaEnhancer: ({ schema, formData, intl }) => {
       let pos = addLighthouseField(schema, intl);
-      addDefaultOptions(schema, formData, intl, pos);
+      pos = addDefaultOptions(schema, formData, intl, pos);
+      templatesOptions(
+        schema,
+        formData,
+        intl,
+        ['show_date'],
+        { show_date: { default: false } },
+        pos,
+      );
       addLinkMoreOptions(schema, formData, intl);
       return schema;
     },
