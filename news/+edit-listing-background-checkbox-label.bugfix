@@ -1,0 +1,1 @@
+In modifica, nella sidebar l'etichetta di una checkbox diventava grigia al click e restava grigia finché non si cliccava altrove, anche togliendo la spunta. Ora resta sempre nera. Inoltre lo sfondo del blocco elenco ("Mostra lo sfondo del blocco") si vede anche in modifica, con lo stesso spazio sopra e sotto della visualizzazione (aggiornato `volto-hideshow-blocks` alla 1.0.9).

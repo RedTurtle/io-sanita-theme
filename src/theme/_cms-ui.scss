@@ -348,6 +348,11 @@ body.cms-ui {
   }
 
   /*Sidebar and widgets*/
+  .ui.checkbox input:active ~ label,
+  .ui.checkbox input:focus ~ label {
+    color: rgba(0, 0, 0, 0.87);
+  }
+
   .sidebar-container .object-listing,
   .icon-align-name {
     svg.icon {
@@ -627,6 +632,11 @@ body.cms-ui {
       .block.listing {
         padding-bottom: 0.2rem !important; //per simulare il pb-4
       }
+    }
+
+    &.py-4 .block.listing:not(.inner) {
+      padding-top: 1.5rem;
+      padding-bottom: 1.5rem;
     }
 
     &.full-width {
