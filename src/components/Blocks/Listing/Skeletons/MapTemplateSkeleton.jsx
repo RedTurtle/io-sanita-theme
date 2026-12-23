@@ -1,5 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import { Row, Col } from 'design-react-kit';
 
 import { ListingContainer } from 'io-sanita-theme/components/Blocks';
 
@@ -19,7 +20,13 @@ const MapTemplateSkeleton = (props) => {
     <div className="map-template">
       <ListingContainer data={props} isEditMode={isEditMode}>
         <div className="template-skeleton">
-          {title && <h2 className="mb-4">{title}</h2>}
+          {title && (
+            <Row>
+              <Col>
+                <h2 className="mb-4">{title}</h2>
+              </Col>
+            </Row>
+          )}
 
           <div className="mb-4">
             <div className="map-skeleton"></div>
