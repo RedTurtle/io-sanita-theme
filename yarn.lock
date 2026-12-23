@@ -10360,7 +10360,7 @@ __metadata:
     volto-feedback-italia: 1.0.8
     volto-form-block-italia: 1.1.2
     volto-gdpr-privacy: 2.4.0
-    volto-hideshow-blocks: ^1.0.8
+    volto-hideshow-blocks: ^1.0.9
     volto-repeatable-content-block: 1.5.0
     volto-rss-block: 3.0.1
     volto-rt-carousel: 1.0.1
@@ -15597,12 +15597,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"volto-hideshow-blocks@npm:^1.0.8":
-  version: 1.0.8
-  resolution: "volto-hideshow-blocks@npm:1.0.8"
+"volto-hideshow-blocks@npm:^1.0.9":
+  version: 1.0.9
+  resolution: "volto-hideshow-blocks@npm:1.0.9"
   peerDependencies:
     "@plone/volto": ^17.0.0
-  checksum: bd3ea07a034de5cf967e400c649703808295a2f33a47c5b291a802ec9a6e03d317d772d2baab9b86594fe4a80760208e70ca80b3c87e9770cdc6eb9a392be91b
+  checksum: 6ea441c119e9c6b84fdda08312a93e2e3f86545b79315362ee4abbc04d68f305c38015d547a14ccbaa2cc91f9ad3db3ec6dfbe9f41f7bf92cbdb3954d1d2f381
   languageName: node
   linkType: hard
 
